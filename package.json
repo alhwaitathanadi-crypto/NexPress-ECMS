@@ -1,0 +1,32 @@
+{
+  "name": "news-dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "commitlint.config.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "exit 0",
+    "build": "npm run build --prefix frontend",
+    "prepare": "husky",
+    "audit:infra": "node scripts/infrastructure-audit.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aidev-hub/news-dashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aidev-hub/news-dashboard/issues"
+  },
+  "homepage": "https://github.com/aidev-hub/news-dashboard#readme",
+  "devDependencies": {
+    "@commitlint/cli": "^20.5.0",
+    "@commitlint/config-conventional": "^20.5.0",
+    "husky": "^9.1.7"
+  }
+}

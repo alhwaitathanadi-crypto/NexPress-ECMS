@@ -1,0 +1,1586 @@
+{
+  "users": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "email",
+      "column": "email"
+    },
+    {
+      "property": "passwordHash",
+      "column": "password_hash"
+    },
+    {
+      "property": "roleId",
+      "column": "role_id"
+    },
+    {
+      "property": "permissionsOverride",
+      "column": "permissions_override"
+    },
+    {
+      "property": "subscriptionTier",
+      "column": "subscription_tier"
+    },
+    {
+      "property": "subscriptionStatus",
+      "column": "subscription_status"
+    },
+    {
+      "property": "stripeCustomerId",
+      "column": "stripe_customer_id"
+    },
+    {
+      "property": "subscriptionEndsAt",
+      "column": "subscription_ends_at"
+    },
+    {
+      "property": "fullName",
+      "column": "full_name"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "settings",
+      "column": "settings"
+    },
+    {
+      "property": "pushToken",
+      "column": "push_token"
+    },
+    {
+      "property": "is2FAEnabled",
+      "column": "is_2fa_enabled"
+    },
+    {
+      "property": "twoFactorSecret",
+      "column": "two_factor_secret"
+    }
+  ],
+  "user_preferences": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "userId",
+      "column": "user_id"
+    },
+    {
+      "property": "categoryId",
+      "column": "category_id"
+    },
+    {
+      "property": "viewCount",
+      "column": "viewCount"
+    },
+    {
+      "property": "lastVisitedAt",
+      "column": "lastVisitedAt"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "roles": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    }
+  ],
+  "permissions": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    }
+  ],
+  "trends": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "topic",
+      "column": "topic"
+    },
+    {
+      "property": "source",
+      "column": "source"
+    },
+    {
+      "property": "countryCode",
+      "column": "countryCode"
+    },
+    {
+      "property": "category",
+      "column": "category"
+    },
+    {
+      "property": "volume",
+      "column": "volume"
+    },
+    {
+      "property": "suggestions",
+      "column": "suggestions"
+    },
+    {
+      "property": "createdAt",
+      "column": "createdAt"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updatedAt"
+    }
+  ],
+  "tenants": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "slug",
+      "column": "slug"
+    },
+    {
+      "property": "status",
+      "column": "status"
+    },
+    {
+      "property": "plan",
+      "column": "plan"
+    },
+    {
+      "property": "expiresAt",
+      "column": "expires_at"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "tasks": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "title",
+      "column": "title"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    },
+    {
+      "property": "status",
+      "column": "status"
+    },
+    {
+      "property": "priority",
+      "column": "priority"
+    },
+    {
+      "property": "type",
+      "column": "type"
+    },
+    {
+      "property": "startDate",
+      "column": "start_date"
+    },
+    {
+      "property": "dueDate",
+      "column": "due_date"
+    },
+    {
+      "property": "estimatedHours",
+      "column": "estimated_hours"
+    },
+    {
+      "property": "actualHours",
+      "column": "actual_hours"
+    },
+    {
+      "property": "position",
+      "column": "position"
+    },
+    {
+      "property": "tags",
+      "column": "tags"
+    },
+    {
+      "property": "customFields",
+      "column": "custom_fields"
+    },
+    {
+      "property": "assigneeId",
+      "column": "assignee_id"
+    },
+    {
+      "property": "reporterId",
+      "column": "reporter_id"
+    },
+    {
+      "property": "listId",
+      "column": "list_id"
+    },
+    {
+      "property": "parentTaskId",
+      "column": "parent_task_id"
+    },
+    {
+      "property": "articleId",
+      "column": "article_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "task_comments": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "content",
+      "column": "content"
+    },
+    {
+      "property": "mentions",
+      "column": "mentions"
+    },
+    {
+      "property": "taskId",
+      "column": "task_id"
+    },
+    {
+      "property": "userId",
+      "column": "user_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "task_attachments": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "filename",
+      "column": "filename"
+    },
+    {
+      "property": "url",
+      "column": "url"
+    },
+    {
+      "property": "mimeType",
+      "column": "mime_type"
+    },
+    {
+      "property": "fileSize",
+      "column": "file_size"
+    },
+    {
+      "property": "taskId",
+      "column": "task_id"
+    },
+    {
+      "property": "uploadedById",
+      "column": "uploaded_by_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "task_activities": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "action",
+      "column": "action"
+    },
+    {
+      "property": "oldValue",
+      "column": "old_value"
+    },
+    {
+      "property": "newValue",
+      "column": "new_value"
+    },
+    {
+      "property": "taskId",
+      "column": "task_id"
+    },
+    {
+      "property": "userId",
+      "column": "user_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "tags": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "slug",
+      "column": "slug"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "subscriptions": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "siteId",
+      "column": "siteId"
+    },
+    {
+      "property": "userId",
+      "column": "userId"
+    },
+    {
+      "property": "planType",
+      "column": "planType"
+    },
+    {
+      "property": "status",
+      "column": "status"
+    },
+    {
+      "property": "stripeSubscriptionId",
+      "column": "stripeSubscriptionId"
+    },
+    {
+      "property": "stripeCustomerId",
+      "column": "stripeCustomerId"
+    },
+    {
+      "property": "currentPeriodEnd",
+      "column": "currentPeriodEnd"
+    },
+    {
+      "property": "cancelAtPeriodEnd",
+      "column": "cancelAtPeriodEnd"
+    },
+    {
+      "property": "createdAt",
+      "column": "createdAt"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updatedAt"
+    }
+  ],
+  "spaces": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    },
+    {
+      "property": "color",
+      "column": "color"
+    },
+    {
+      "property": "icon",
+      "column": "icon"
+    },
+    {
+      "property": "createdById",
+      "column": "created_by_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "sites": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "domain",
+      "column": "domain"
+    },
+    {
+      "property": "logo",
+      "column": "logo"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    },
+    {
+      "property": "defaultLocale",
+      "column": "defaultLocale"
+    },
+    {
+      "property": "settings",
+      "column": "settings"
+    },
+    {
+      "property": "tenantId",
+      "column": "tenant_id"
+    },
+    {
+      "property": "plan",
+      "column": "plan"
+    },
+    {
+      "property": "limits",
+      "column": "limits"
+    },
+    {
+      "property": "isActive",
+      "column": "isActive"
+    },
+    {
+      "property": "customDomain",
+      "column": "custom_domain"
+    },
+    {
+      "property": "domainVerified",
+      "column": "domain_verified"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "system_settings": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "key",
+      "column": "key"
+    },
+    {
+      "property": "value",
+      "column": "value"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "notifications": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "userId",
+      "column": "userId"
+    },
+    {
+      "property": "type",
+      "column": "type"
+    },
+    {
+      "property": "title",
+      "column": "title"
+    },
+    {
+      "property": "message",
+      "column": "message"
+    },
+    {
+      "property": "link",
+      "column": "link"
+    },
+    {
+      "property": "relatedArticleId",
+      "column": "relatedArticleId"
+    },
+    {
+      "property": "metadata",
+      "column": "metadata"
+    },
+    {
+      "property": "read",
+      "column": "read"
+    },
+    {
+      "property": "priority",
+      "column": "priority"
+    },
+    {
+      "property": "createdAt",
+      "column": "createdAt"
+    }
+  ],
+  "subscribers": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "email",
+      "column": "email"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "isActive",
+      "column": "is_active"
+    },
+    {
+      "property": "tags",
+      "column": "tags"
+    },
+    {
+      "property": "channels",
+      "column": "channels"
+    },
+    {
+      "property": "preferences",
+      "column": "preferences"
+    },
+    {
+      "property": "deliveryTiming",
+      "column": "delivery_timing"
+    },
+    {
+      "property": "pushSubscription",
+      "column": "push_subscription"
+    },
+    {
+      "property": "subscribedAt",
+      "column": "subscribed_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "newsletter_campaigns": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "subject",
+      "column": "subject"
+    },
+    {
+      "property": "content",
+      "column": "content"
+    },
+    {
+      "property": "designConfig",
+      "column": "designConfig"
+    },
+    {
+      "property": "htmlContent",
+      "column": "htmlContent"
+    },
+    {
+      "property": "status",
+      "column": "status"
+    },
+    {
+      "property": "authorId",
+      "column": "author_id"
+    },
+    {
+      "property": "scheduledFor",
+      "column": "scheduled_for"
+    },
+    {
+      "property": "sentAt",
+      "column": "sent_at"
+    },
+    {
+      "property": "sentCount",
+      "column": "sent_count"
+    },
+    {
+      "property": "openCount",
+      "column": "open_count"
+    },
+    {
+      "property": "clickCount",
+      "column": "click_count"
+    },
+    {
+      "property": "channelStats",
+      "column": "channel_stats"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "media_folders": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "parentId",
+      "column": "parent_id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "assets": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "filename",
+      "column": "filename"
+    },
+    {
+      "property": "url",
+      "column": "url"
+    },
+    {
+      "property": "mimeType",
+      "column": "mime_type"
+    },
+    {
+      "property": "size",
+      "column": "size"
+    },
+    {
+      "property": "altText",
+      "column": "alt_text"
+    },
+    {
+      "property": "uploadedBy",
+      "column": "uploaded_by"
+    },
+    {
+      "property": "folderId",
+      "column": "folder_id"
+    },
+    {
+      "property": "tags",
+      "column": "tags"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "originalAssetId",
+      "column": "original_asset_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "lists": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "color",
+      "column": "color"
+    },
+    {
+      "property": "position",
+      "column": "position"
+    },
+    {
+      "property": "folderId",
+      "column": "folder_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "forms": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "title",
+      "column": "title"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    },
+    {
+      "property": "fields",
+      "column": "fields"
+    },
+    {
+      "property": "settings",
+      "column": "settings"
+    },
+    {
+      "property": "isPublished",
+      "column": "isPublished"
+    },
+    {
+      "property": "createdAt",
+      "column": "createdAt"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updatedAt"
+    },
+    {
+      "property": "siteId",
+      "column": "siteId"
+    }
+  ],
+  "form_submissions": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "formId",
+      "column": "formId"
+    },
+    {
+      "property": "data",
+      "column": "data"
+    },
+    {
+      "property": "metadata",
+      "column": "metadata"
+    },
+    {
+      "property": "status",
+      "column": "status"
+    },
+    {
+      "property": "createdAt",
+      "column": "createdAt"
+    }
+  ],
+  "folders": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "color",
+      "column": "color"
+    },
+    {
+      "property": "spaceId",
+      "column": "space_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "public_comments": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "articleId",
+      "column": "articleId"
+    },
+    {
+      "property": "authorName",
+      "column": "authorName"
+    },
+    {
+      "property": "authorEmail",
+      "column": "authorEmail"
+    },
+    {
+      "property": "content",
+      "column": "content"
+    },
+    {
+      "property": "parentId",
+      "column": "parentId"
+    },
+    {
+      "property": "isApproved",
+      "column": "isApproved"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "comments": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "content",
+      "column": "content"
+    },
+    {
+      "property": "authorId",
+      "column": "authorId"
+    },
+    {
+      "property": "articleId",
+      "column": "articleId"
+    },
+    {
+      "property": "createdAt",
+      "column": "createdAt"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updatedAt"
+    }
+  ],
+  "categories": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "parentId",
+      "column": "parent_id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "slug",
+      "column": "slug"
+    },
+    {
+      "property": "color",
+      "column": "color"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "authors": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "bio",
+      "column": "bio"
+    },
+    {
+      "property": "image",
+      "column": "image"
+    },
+    {
+      "property": "twitter",
+      "column": "twitter"
+    },
+    {
+      "property": "facebook",
+      "column": "facebook"
+    },
+    {
+      "property": "instagram",
+      "column": "instagram"
+    },
+    {
+      "property": "linkedin",
+      "column": "linkedin"
+    },
+    {
+      "property": "tiktok",
+      "column": "tiktok"
+    },
+    {
+      "property": "youtube",
+      "column": "youtube"
+    },
+    {
+      "property": "website",
+      "column": "website"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "audit_logs": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "action",
+      "column": "action"
+    },
+    {
+      "property": "entityType",
+      "column": "entityType"
+    },
+    {
+      "property": "entityId",
+      "column": "entityId"
+    },
+    {
+      "property": "details",
+      "column": "details"
+    },
+    {
+      "property": "userId",
+      "column": "user_id"
+    },
+    {
+      "property": "ipAddress",
+      "column": "ipAddress"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "articles": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "shortId",
+      "column": "short_id"
+    },
+    {
+      "property": "title",
+      "column": "title"
+    },
+    {
+      "property": "slug",
+      "column": "slug"
+    },
+    {
+      "property": "subtitle",
+      "column": "subtitle"
+    },
+    {
+      "property": "content",
+      "column": "content"
+    },
+    {
+      "property": "excerpt",
+      "column": "excerpt"
+    },
+    {
+      "property": "status",
+      "column": "status"
+    },
+    {
+      "property": "authorId",
+      "column": "author_id"
+    },
+    {
+      "property": "authorRefId",
+      "column": "author_ref_id"
+    },
+    {
+      "property": "categoryId",
+      "column": "category_id"
+    },
+    {
+      "property": "aiMetadata",
+      "column": "ai_metadata"
+    },
+    {
+      "property": "views",
+      "column": "views"
+    },
+    {
+      "property": "scheduledFor",
+      "column": "scheduled_for"
+    },
+    {
+      "property": "isFactChecked",
+      "column": "isFactChecked"
+    },
+    {
+      "property": "postToSocial",
+      "column": "postToSocial"
+    },
+    {
+      "property": "featuredImage",
+      "column": "featured_image"
+    },
+    {
+      "property": "isPremium",
+      "column": "isPremium"
+    },
+    {
+      "property": "audioUrl",
+      "column": "audio_url"
+    },
+    {
+      "property": "videoUrl",
+      "column": "video_url"
+    },
+    {
+      "property": "publishedAt",
+      "column": "published_at"
+    },
+    {
+      "property": "metaTags",
+      "column": "metaTags"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "article_views": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "articleId",
+      "column": "article_id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "ipHash",
+      "column": "ip_hash"
+    },
+    {
+      "property": "userAgent",
+      "column": "user_agent"
+    },
+    {
+      "property": "referrer",
+      "column": "referrer"
+    },
+    {
+      "property": "metadata",
+      "column": "metadata"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "article_versions": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "articleId",
+      "column": "article_id"
+    },
+    {
+      "property": "snapshot",
+      "column": "snapshot"
+    },
+    {
+      "property": "savedById",
+      "column": "saved_by_id"
+    },
+    {
+      "property": "changeNote",
+      "column": "change_note"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "article_locks": [
+    {
+      "property": "lockedById",
+      "column": "locked_by_id"
+    },
+    {
+      "property": "expiresAt",
+      "column": "expires_at"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "relation",
+      "column": "article_id"
+    }
+  ],
+  "article_comments": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "articleId",
+      "column": "article_id"
+    },
+    {
+      "property": "authorId",
+      "column": "author_id"
+    },
+    {
+      "property": "content",
+      "column": "content"
+    },
+    {
+      "property": "parentId",
+      "column": "parent_id"
+    },
+    {
+      "property": "isResolution",
+      "column": "isResolution"
+    },
+    {
+      "property": "resolvedAt",
+      "column": "resolved_at"
+    },
+    {
+      "property": "resolvedById",
+      "column": "resolved_by_id"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "activity_logs": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "userId",
+      "column": "user_id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "action",
+      "column": "action"
+    },
+    {
+      "property": "details",
+      "column": "details"
+    },
+    {
+      "property": "ipAddress",
+      "column": "ip_address"
+    },
+    {
+      "property": "userAgent",
+      "column": "user_agent"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "share_events": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "articleId",
+      "column": "article_id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "platform",
+      "column": "platform"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    }
+  ],
+  "article_engagements": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "articleId",
+      "column": "article_id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "visitorId",
+      "column": "visitor_id"
+    },
+    {
+      "property": "maxScrollDepth",
+      "column": "max_scroll_depth"
+    },
+    {
+      "property": "timeOnPage",
+      "column": "time_on_page"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "ad_insights": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "creativeId",
+      "column": "creative_id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "date",
+      "column": "date"
+    },
+    {
+      "property": "impressions",
+      "column": "impressions"
+    },
+    {
+      "property": "clicks",
+      "column": "clicks"
+    },
+    {
+      "property": "revenue",
+      "column": "revenue"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "ad_creatives": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "type",
+      "column": "type"
+    },
+    {
+      "property": "content",
+      "column": "content"
+    },
+    {
+      "property": "targetUrl",
+      "column": "targetUrl"
+    },
+    {
+      "property": "placement",
+      "column": "placement"
+    },
+    {
+      "property": "pricingModel",
+      "column": "pricingModel"
+    },
+    {
+      "property": "pricePerUnit",
+      "column": "pricePerUnit"
+    },
+    {
+      "property": "impressions",
+      "column": "impressions"
+    },
+    {
+      "property": "clicks",
+      "column": "clicks"
+    },
+    {
+      "property": "totalRevenue",
+      "column": "total_revenue"
+    },
+    {
+      "property": "campaignId",
+      "column": "campaign_id"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "isActive",
+      "column": "isActive"
+    },
+    {
+      "property": "priority",
+      "column": "priority"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ],
+  "ad_campaigns": [
+    {
+      "property": "id",
+      "column": "id"
+    },
+    {
+      "property": "name",
+      "column": "name"
+    },
+    {
+      "property": "description",
+      "column": "description"
+    },
+    {
+      "property": "status",
+      "column": "status"
+    },
+    {
+      "property": "startDate",
+      "column": "startDate"
+    },
+    {
+      "property": "endDate",
+      "column": "endDate"
+    },
+    {
+      "property": "budget",
+      "column": "budget"
+    },
+    {
+      "property": "totalRevenue",
+      "column": "total_revenue"
+    },
+    {
+      "property": "siteId",
+      "column": "site_id"
+    },
+    {
+      "property": "isActive",
+      "column": "isActive"
+    },
+    {
+      "property": "createdAt",
+      "column": "created_at"
+    },
+    {
+      "property": "updatedAt",
+      "column": "updated_at"
+    }
+  ]
+}

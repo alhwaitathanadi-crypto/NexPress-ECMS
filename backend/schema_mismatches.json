@@ -1,0 +1,23 @@
+{
+  "assets": {
+    "missingColumns": [
+      "site_id",
+      "original_asset_id"
+    ]
+  },
+  "article_comments": {
+    "missingTable": true
+  },
+  "activity_logs": {
+    "missingTable": true
+  },
+  "ad_insights": {
+    "missingTable": true
+  },
+  "ad_creatives": {
+    "missingTable": true
+  },
+  "ad_campaigns": {
+    "missingTable": true
+  }
+}

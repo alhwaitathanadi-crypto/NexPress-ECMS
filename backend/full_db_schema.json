@@ -1,0 +1,1454 @@
+{
+  "article_engagements": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "article_id",
+      "type": "uuid"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "visitor_id",
+      "type": "character varying"
+    },
+    {
+      "name": "max_scroll_depth",
+      "type": "integer"
+    },
+    {
+      "name": "time_on_page",
+      "type": "integer"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp with time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp with time zone"
+    }
+  ],
+  "article_locks": [
+    {
+      "name": "article_id",
+      "type": "uuid"
+    },
+    {
+      "name": "locked_by_id",
+      "type": "uuid"
+    },
+    {
+      "name": "expires_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "article_revisions": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "article_id",
+      "type": "uuid"
+    },
+    {
+      "name": "content",
+      "type": "text"
+    },
+    {
+      "name": "excerpt",
+      "type": "text"
+    },
+    {
+      "name": "author_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "subtitle",
+      "type": "text"
+    },
+    {
+      "name": "title",
+      "type": "text"
+    }
+  ],
+  "article_tags": [
+    {
+      "name": "articlesId",
+      "type": "uuid"
+    },
+    {
+      "name": "tagsId",
+      "type": "uuid"
+    }
+  ],
+  "article_versions": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "article_id",
+      "type": "uuid"
+    },
+    {
+      "name": "snapshot",
+      "type": "jsonb"
+    },
+    {
+      "name": "saved_by_id",
+      "type": "uuid"
+    },
+    {
+      "name": "change_note",
+      "type": "character varying"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "article_views": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "article_id",
+      "type": "uuid"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "user_agent",
+      "type": "text"
+    },
+    {
+      "name": "referrer",
+      "type": "text"
+    },
+    {
+      "name": "ip_hash",
+      "type": "text"
+    },
+    {
+      "name": "metadata",
+      "type": "jsonb"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp with time zone"
+    }
+  ],
+  "articles": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "short_id",
+      "type": "character varying"
+    },
+    {
+      "name": "title",
+      "type": "character varying"
+    },
+    {
+      "name": "slug",
+      "type": "character varying"
+    },
+    {
+      "name": "content",
+      "type": "text"
+    },
+    {
+      "name": "excerpt",
+      "type": "text"
+    },
+    {
+      "name": "status",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "author_id",
+      "type": "uuid"
+    },
+    {
+      "name": "category_id",
+      "type": "uuid"
+    },
+    {
+      "name": "ai_metadata",
+      "type": "jsonb"
+    },
+    {
+      "name": "views",
+      "type": "integer"
+    },
+    {
+      "name": "scheduled_for",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "isFactChecked",
+      "type": "boolean"
+    },
+    {
+      "name": "postToSocial",
+      "type": "boolean"
+    },
+    {
+      "name": "featured_image",
+      "type": "character varying"
+    },
+    {
+      "name": "isPremium",
+      "type": "boolean"
+    },
+    {
+      "name": "published_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "metaTags",
+      "type": "jsonb"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "subtitle",
+      "type": "character varying"
+    },
+    {
+      "name": "author_ref_id",
+      "type": "uuid"
+    },
+    {
+      "name": "is_premium",
+      "type": "boolean"
+    },
+    {
+      "name": "audio_url",
+      "type": "text"
+    },
+    {
+      "name": "video_url",
+      "type": "text"
+    },
+    {
+      "name": "meta_tags",
+      "type": "jsonb"
+    }
+  ],
+  "assets": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "filename",
+      "type": "character varying"
+    },
+    {
+      "name": "url",
+      "type": "character varying"
+    },
+    {
+      "name": "mime_type",
+      "type": "character varying"
+    },
+    {
+      "name": "size",
+      "type": "integer"
+    },
+    {
+      "name": "alt_text",
+      "type": "character varying"
+    },
+    {
+      "name": "uploaded_by",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "folder_id",
+      "type": "uuid"
+    },
+    {
+      "name": "tags",
+      "type": "text"
+    },
+    {
+      "name": "site_ids",
+      "type": "text"
+    }
+  ],
+  "audit_logs": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "action",
+      "type": "character varying"
+    },
+    {
+      "name": "entityType",
+      "type": "character varying"
+    },
+    {
+      "name": "entityId",
+      "type": "character varying"
+    },
+    {
+      "name": "details",
+      "type": "jsonb"
+    },
+    {
+      "name": "user_id",
+      "type": "uuid"
+    },
+    {
+      "name": "ipAddress",
+      "type": "character varying"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "authors": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "bio",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "character varying"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "twitter",
+      "type": "character varying"
+    },
+    {
+      "name": "facebook",
+      "type": "character varying"
+    },
+    {
+      "name": "instagram",
+      "type": "character varying"
+    },
+    {
+      "name": "linkedin",
+      "type": "character varying"
+    },
+    {
+      "name": "tiktok",
+      "type": "character varying"
+    },
+    {
+      "name": "youtube",
+      "type": "character varying"
+    },
+    {
+      "name": "website",
+      "type": "character varying"
+    }
+  ],
+  "categories": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "parent_id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "slug",
+      "type": "character varying"
+    },
+    {
+      "name": "color",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "comments": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "content",
+      "type": "text"
+    },
+    {
+      "name": "authorId",
+      "type": "uuid"
+    },
+    {
+      "name": "articleId",
+      "type": "uuid"
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updatedAt",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "folders": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "color",
+      "type": "character varying"
+    },
+    {
+      "name": "space_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "form_submissions": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "formId",
+      "type": "uuid"
+    },
+    {
+      "name": "data",
+      "type": "jsonb"
+    },
+    {
+      "name": "metadata",
+      "type": "jsonb"
+    },
+    {
+      "name": "status",
+      "type": "character varying"
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "forms": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "title",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "name": "fields",
+      "type": "jsonb"
+    },
+    {
+      "name": "settings",
+      "type": "jsonb"
+    },
+    {
+      "name": "isPublished",
+      "type": "boolean"
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updatedAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "siteId",
+      "type": "uuid"
+    }
+  ],
+  "lists": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "color",
+      "type": "character varying"
+    },
+    {
+      "name": "position",
+      "type": "integer"
+    },
+    {
+      "name": "folder_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "media_folders": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "parent_id",
+      "type": "uuid"
+    },
+    {
+      "name": "site_id",
+      "type": "character varying"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "migrations": [
+    {
+      "name": "id",
+      "type": "integer"
+    },
+    {
+      "name": "timestamp",
+      "type": "bigint"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    }
+  ],
+  "newsletter_campaigns": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "subject",
+      "type": "character varying"
+    },
+    {
+      "name": "content",
+      "type": "text"
+    },
+    {
+      "name": "status",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "author_id",
+      "type": "uuid"
+    },
+    {
+      "name": "scheduled_for",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "sent_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "sent_count",
+      "type": "integer"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "designConfig",
+      "type": "jsonb"
+    },
+    {
+      "name": "htmlContent",
+      "type": "text"
+    },
+    {
+      "name": "open_count",
+      "type": "integer"
+    },
+    {
+      "name": "click_count",
+      "type": "integer"
+    },
+    {
+      "name": "channel_stats",
+      "type": "jsonb"
+    }
+  ],
+  "notification": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "message",
+      "type": "character varying"
+    },
+    {
+      "name": "type",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "read",
+      "type": "boolean"
+    },
+    {
+      "name": "relatedArticleId",
+      "type": "character varying"
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "userId",
+      "type": "uuid"
+    }
+  ],
+  "notifications": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "userId",
+      "type": "uuid"
+    },
+    {
+      "name": "title",
+      "type": "character varying"
+    },
+    {
+      "name": "link",
+      "type": "character varying"
+    },
+    {
+      "name": "metadata",
+      "type": "jsonb"
+    },
+    {
+      "name": "read",
+      "type": "boolean"
+    },
+    {
+      "name": "priority",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "message",
+      "type": "text"
+    },
+    {
+      "name": "relatedArticleId",
+      "type": "character varying"
+    },
+    {
+      "name": "type",
+      "type": "USER-DEFINED"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "character varying"
+    }
+  ],
+  "public_comments": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "articleId",
+      "type": "character varying"
+    },
+    {
+      "name": "authorName",
+      "type": "character varying"
+    },
+    {
+      "name": "authorEmail",
+      "type": "character varying"
+    },
+    {
+      "name": "content",
+      "type": "text"
+    },
+    {
+      "name": "parentId",
+      "type": "character varying"
+    },
+    {
+      "name": "isApproved",
+      "type": "boolean"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "role_permissions": [
+    {
+      "name": "role_id",
+      "type": "uuid"
+    },
+    {
+      "name": "permission_id",
+      "type": "uuid"
+    }
+  ],
+  "roles": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "character varying"
+    }
+  ],
+  "share_events": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "article_id",
+      "type": "uuid"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "platform",
+      "type": "character varying"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp with time zone"
+    }
+  ],
+  "sites": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "domain",
+      "type": "character varying"
+    },
+    {
+      "name": "logo",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "character varying"
+    },
+    {
+      "name": "defaultLocale",
+      "type": "character varying"
+    },
+    {
+      "name": "settings",
+      "type": "jsonb"
+    },
+    {
+      "name": "isActive",
+      "type": "boolean"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "plan",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "limits",
+      "type": "jsonb"
+    },
+    {
+      "name": "tenant_id",
+      "type": "uuid"
+    },
+    {
+      "name": "custom_domain",
+      "type": "character varying"
+    },
+    {
+      "name": "domain_verified",
+      "type": "boolean"
+    }
+  ],
+  "spaces": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "name": "color",
+      "type": "character varying"
+    },
+    {
+      "name": "icon",
+      "type": "character varying"
+    },
+    {
+      "name": "created_by_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "subscribers": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "email",
+      "type": "character varying"
+    },
+    {
+      "name": "is_active",
+      "type": "boolean"
+    },
+    {
+      "name": "subscribed_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "tags",
+      "type": "jsonb"
+    },
+    {
+      "name": "channels",
+      "type": "jsonb"
+    },
+    {
+      "name": "preferences",
+      "type": "jsonb"
+    },
+    {
+      "name": "delivery_timing",
+      "type": "character varying"
+    },
+    {
+      "name": "push_subscription",
+      "type": "jsonb"
+    }
+  ],
+  "subscriptions": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "siteId",
+      "type": "character varying"
+    },
+    {
+      "name": "userId",
+      "type": "uuid"
+    },
+    {
+      "name": "planType",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "status",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "stripeSubscriptionId",
+      "type": "character varying"
+    },
+    {
+      "name": "stripeCustomerId",
+      "type": "character varying"
+    },
+    {
+      "name": "currentPeriodEnd",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "cancelAtPeriodEnd",
+      "type": "boolean"
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updatedAt",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "system_settings": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "key",
+      "type": "character varying"
+    },
+    {
+      "name": "value",
+      "type": "jsonb"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "tags": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "slug",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "name": "site_id",
+      "type": "character varying"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "task_activities": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "action",
+      "type": "character varying"
+    },
+    {
+      "name": "old_value",
+      "type": "jsonb"
+    },
+    {
+      "name": "new_value",
+      "type": "jsonb"
+    },
+    {
+      "name": "task_id",
+      "type": "uuid"
+    },
+    {
+      "name": "user_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "task_attachments": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "filename",
+      "type": "character varying"
+    },
+    {
+      "name": "url",
+      "type": "character varying"
+    },
+    {
+      "name": "mime_type",
+      "type": "character varying"
+    },
+    {
+      "name": "file_size",
+      "type": "integer"
+    },
+    {
+      "name": "task_id",
+      "type": "uuid"
+    },
+    {
+      "name": "uploaded_by_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "task_comments": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "content",
+      "type": "text"
+    },
+    {
+      "name": "mentions",
+      "type": "jsonb"
+    },
+    {
+      "name": "task_id",
+      "type": "uuid"
+    },
+    {
+      "name": "user_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "tasks": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "title",
+      "type": "character varying"
+    },
+    {
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "name": "status",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "priority",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "type",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "start_date",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "due_date",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "estimated_hours",
+      "type": "double precision"
+    },
+    {
+      "name": "actual_hours",
+      "type": "double precision"
+    },
+    {
+      "name": "position",
+      "type": "integer"
+    },
+    {
+      "name": "tags",
+      "type": "jsonb"
+    },
+    {
+      "name": "custom_fields",
+      "type": "jsonb"
+    },
+    {
+      "name": "assignee_id",
+      "type": "uuid"
+    },
+    {
+      "name": "reporter_id",
+      "type": "uuid"
+    },
+    {
+      "name": "list_id",
+      "type": "uuid"
+    },
+    {
+      "name": "parent_task_id",
+      "type": "uuid"
+    },
+    {
+      "name": "article_id",
+      "type": "uuid"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "tenants": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "name",
+      "type": "character varying"
+    },
+    {
+      "name": "slug",
+      "type": "character varying"
+    },
+    {
+      "name": "status",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "plan",
+      "type": "USER-DEFINED"
+    },
+    {
+      "name": "expires_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "trends": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "topic",
+      "type": "character varying"
+    },
+    {
+      "name": "source",
+      "type": "character varying"
+    },
+    {
+      "name": "countryCode",
+      "type": "character varying"
+    },
+    {
+      "name": "category",
+      "type": "character varying"
+    },
+    {
+      "name": "volume",
+      "type": "integer"
+    },
+    {
+      "name": "suggestions",
+      "type": "jsonb"
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updatedAt",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "user_preferences": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "user_id",
+      "type": "uuid"
+    },
+    {
+      "name": "category_id",
+      "type": "uuid"
+    },
+    {
+      "name": "viewCount",
+      "type": "integer"
+    },
+    {
+      "name": "lastVisitedAt",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    }
+  ],
+  "users": [
+    {
+      "name": "id",
+      "type": "uuid"
+    },
+    {
+      "name": "email",
+      "type": "character varying"
+    },
+    {
+      "name": "password_hash",
+      "type": "character varying"
+    },
+    {
+      "name": "full_name",
+      "type": "character varying"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "site_id",
+      "type": "uuid"
+    },
+    {
+      "name": "settings",
+      "type": "jsonb"
+    },
+    {
+      "name": "push_token",
+      "type": "character varying"
+    },
+    {
+      "name": "stripe_customer_id",
+      "type": "character varying"
+    },
+    {
+      "name": "subscription_ends_at",
+      "type": "timestamp without time zone"
+    },
+    {
+      "name": "subscription_tier",
+      "type": "character varying"
+    },
+    {
+      "name": "subscription_status",
+      "type": "character varying"
+    },
+    {
+      "name": "role_id",
+      "type": "uuid"
+    },
+    {
+      "name": "permissions_override",
+      "type": "jsonb"
+    },
+    {
+      "name": "is_2fa_enabled",
+      "type": "boolean"
+    },
+    {
+      "name": "two_factor_secret",
+      "type": "character varying"
+    }
+  ]
+}

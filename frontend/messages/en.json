@@ -1,0 +1,1236 @@
+{
+  "Sidebar": {
+    "brandName": "NexPress",
+    "dashboard": "Dashboard",
+    "contentGroup": "Content",
+    "publishingGroup": "Publishing & Engagement",
+    "performanceGroup": "Performance",
+    "articles": "Articles",
+    "authors": "Authors",
+    "tags": "Tags",
+    "categories": "Categories",
+    "media": "Media Library",
+    "subscribers": "Subscribers",
+    "newsletters": "Newsletters",
+    "auditLogs": "Audit Logs",
+    "rolesManagement": "Roles & Permissions",
+    "settings": "Settings",
+    "analytics": "Analytics",
+    "sites": "Sites",
+    "forms": "Forms",
+    "users": "Users",
+    "apiSettings": "API & AI Settings",
+    "tasks": "Tasks Center",
+    "ads": "Ads Management",
+    "profile": "Profile",
+    "siteSettings": "Site Settings",
+    "logout": "Logout",
+    "roles": {
+      "admin": "Admin",
+      "editor": "Editor",
+      "user": "User"
+    }
+  },
+  "Header": {
+    "notifications": "Notifications",
+    "markAllRead": "Mark all as read",
+    "noNotifications": "No notifications to display",
+    "deleteNotification": "Delete notification",
+    "switchLanguage": "Switch Language",
+    "roles": {
+      "admin": "Admin",
+      "editor": "Editor",
+      "user": "User"
+    },
+    "menu": {
+      "profile": "Profile",
+      "settings": "Account Settings",
+      "logout": "Logout"
+    },
+    "viewAll": "View All Notifications",
+    "unread": "unread",
+    "types": {
+      "article_status": "Article Status",
+      "article_comment": "New Comment",
+      "system_alert": "System Alert"
+    },
+    "nav": {
+      "newArticle": "New Article",
+      "dashboard": "Dashboard",
+      "hub": "Feature Hub",
+      "articles": "Articles",
+      "authors": "Authors",
+      "tags": "Tags",
+      "categories": "Categories",
+      "media": "Media",
+      "newsletters": "Newsletters",
+      "analytics": "Analytics",
+      "tasks": "Tasks",
+      "ads": "Ads",
+      "forms": "Forms",
+      "settings": "Settings",
+      "users": "Users",
+      "roles": "Roles",
+      "sites": "Sites",
+      "api": "API Settings",
+      "audit": "Audit Logs",
+      "more": "More",
+      "support": "Support",
+      "subscriptions": "Subscriptions",
+      "aiLab": "AI Lab",
+      "seo": "SEO",
+      "comments": "Comments",
+      "groups": {
+        "content": "Content",
+        "publishing": "Publishing",
+        "commerce": "Commerce",
+        "tools": "Tools",
+        "system": "System"
+      }
+    },
+    "search": {
+      "placeholder": "Search articles, authors, media, tags...",
+      "noResults": "No results found for \"{query}\"",
+      "articles": "Articles",
+      "authors": "Authors",
+      "media": "Media",
+      "tags": "Tags",
+      "advancedFilters": "Advanced Filters",
+      "dateRange": "Date Range",
+      "category": "Category",
+      "type": "Type",
+      "all": "All"
+    }
+  },
+  "Dashboard": {
+    "title": "Overview",
+    "description": "A quick look at your article performance and team activity today.",
+    "statsGrid": "Statistics Grid",
+    "newArticle": "New Article",
+    "resetLayout": "Reset Layout",
+    "confirmReset": "Are you sure you want to reset the dashboard layout? Current widget arrangement will be lost.",
+    "addWidget": "Add Widget",
+    "noRemovedWidgets": "All widgets are currently active.",
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "remove": "Remove from board",
+    "viewAllFeatures": "Platform Hub",
+    "engagement": "Engagement",
+    "publishedToday": "Published Today",
+    "pendingReview": "Pending Review",
+    "myTasks": "My Tasks",
+    "trending": "Trending Now",
+    "topArticles": "Top Articles",
+    "avgAiscore": "Avg AI Score",
+    "viewsToday": "Views Today",
+    "activeEditors": "Active Editors",
+    "recentArticles": "Recent Articles",
+    "comparison": "vs last month",
+    "viewAll": "View All",
+    "noArticles": "No articles to display",
+    "byAuthor": "By {author}",
+    "units": {
+      "article": "Article",
+      "view": "View"
+    },
+    "activity": {
+      "title": "Recent Activity",
+      "noActivity": "No recent activity",
+      "updated": "{author} updated: {title}"
+    },
+    "charts": {
+      "articlesOverTime": "Articles Over Time",
+      "statusDistribution": "Status Distribution",
+      "articlesByCategory": "Articles by Category",
+      "last30Days": "Last 30 Days",
+      "uncategorized": "Uncategorized",
+      "editorialHeatmap": "Editorial Heatmap",
+      "heatmapDescription": "Distribution of editorial activity across hours and days",
+      "noData": "No data available currently to display the chart",
+      "noDataSimple": "No data",
+      "peakEngagement": "Peak Audience Engagement",
+      "editorProductivity": "Editor Productivity"
+    },
+    "widgets": {
+      "chart-area": "Articles Over Time",
+      "chart-pie": "Status Distribution",
+      "chart-bar": "Articles by Category",
+      "heatmap": "Editorial Heatmap",
+      "productivity": "Editor Productivity",
+      "peak-engagement": "Peak Engagement",
+      "top-articles": "Top Articles",
+      "my-tasks": "My Current Tasks",
+      "trending": "Trending Now",
+      "recent-articles": "Recent Articles",
+      "social-media-stats": "Social Media Insights",
+      "count_suffix": "widgets",
+      "legend": {
+        "medium": "Medium",
+        "veryHigh": "Very High",
+        "low": "Low",
+        "high": "High"
+      }
+    },
+    "performance": "Performance",
+    "statuses": {
+      "DRAFT": "Draft",
+      "PUBLISHED": "Published",
+      "PENDING_REVIEW": "Pending Review",
+      "SCHEDULED": "Scheduled"
+    },
+    "roles": {
+      "admin": "Admin",
+      "editor": "Editor",
+      "reporter": "Reporter"
+    },
+    "totalArticles": "Total Articles"
+  },
+  "Common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "prev": "Previous",
+    "next": "Next",
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Error occurred",
+    "admin": "Admin",
+    "uncategorized": "Uncategorized"
+  },
+  "Categories": {
+    "title": "Categories",
+    "subtitle": "Manage article and news categories",
+    "addCategory": "Add Category",
+    "noCategories": "No categories found",
+    "noCategoriesSub": "Start by creating a category to organize your articles",
+    "createNew": "Create new category",
+    "deleteConfirm": "Are you sure you want to delete this category?",
+    "edit": "Edit",
+    "delete": "Delete",
+    "modal": {
+      "editTitle": "Edit Category",
+      "createTitle": "New Category",
+      "nameLabel": "Category Name",
+      "namePlaceholder": "e.g. Politics, Sports, Tech...",
+      "colorLabel": "Category Color",
+      "descLabel": "Description (Optional)",
+      "descPlaceholder": "Brief description of the category...",
+      "preview": "Preview:",
+      "save": "Save Changes",
+      "create": "Create"
+    }
+  },
+  "Tags": {
+    "title": "Tags",
+    "subtitle": "Manage article tags and keywords",
+    "addTag": "Add Tag",
+    "noTags": "No tags found",
+    "noTagsSub": "Start by creating tags to help organize your content",
+    "createNew": "Create new tag",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleteConfirm": "Are you sure you want to delete this tag?",
+    "articlesCount": "{count} articles",
+    "cancel": "Cancel",
+    "modal": {
+      "createTitle": "Create New Tag",
+      "editTitle": "Edit Tag",
+      "nameLabel": "Tag Name",
+      "namePlaceholder": "e.g. Health, Artificial Intelligence...",
+      "descLabel": "Description",
+      "descPlaceholder": "Brief description of the tag...",
+      "save": "Save Changes",
+      "create": "Create Tag",
+      "preview": "Preview:"
+    }
+  },
+  "Authors": {
+    "title": "Authors",
+    "subtitle": "Manage article authors and contributors",
+    "addAuthor": "Add Author",
+    "noAuthors": "No registered authors",
+    "noAuthorsSub": "Start by adding authors to allow them to write articles",
+    "createNew": "Create New Author",
+    "deleteConfirm": "Are you sure you want to delete author \"{name}\"?",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "modal": {
+      "editTitle": "Edit Author Details",
+      "createTitle": "New Author",
+      "nameLabel": "Author Name",
+      "namePlaceholder": "Enter author's full name...",
+      "save": "Save Changes",
+      "create": "Add Author",
+      "socialTitle": "Social Media Links",
+      "twitter": "X (formerly Twitter) URL",
+      "facebook": "Facebook URL",
+      "instagram": "Instagram URL",
+      "linkedin": "LinkedIn URL",
+      "x": "X Account URL",
+      "tiktok": "TikTok URL",
+      "youtube": "YouTube URL",
+      "website": "Website URL"
+    }
+  },
+  "Articles": {
+    "title": "Articles",
+    "subtitle": "Manage content and approve drafts",
+    "newArticle": "New Article",
+    "noArticles": "No articles found",
+    "advancedFilter": "Advanced Filter",
+    "table": {
+      "image": "Image",
+      "title": "Title",
+      "category": "Category",
+      "author": "Author",
+      "status": "Status",
+      "views": "Views",
+      "date": "Date",
+      "actions": "Actions",
+      "page": "Page"
+    },
+    "statuses": {
+      "all": "All Statuses",
+      "draft": "Draft",
+      "pending": "Pending Review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "published": "Published",
+      "published_state": "Published",
+      "scheduled": "Scheduled"
+    },
+    "filters": {
+      "category": "Category",
+      "tag": "Tag",
+      "author": "Author",
+      "dateFrom": "From Date",
+      "dateTo": "To Date",
+      "all": "All"
+    },
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "import": "WP Import",
+      "quickPublish": "Quick Publish",
+      "copyLink": "Copy Preview Link",
+      "bulkApprove": "Approve Selected",
+      "bulkUnpublish": "Unpublish Selected",
+      "bulkDelete": "Delete Selected",
+      "performance": "Performance"
+    },
+    "mobile": {
+      "viewDetails": "View Details",
+      "actions": "Quick Actions"
+    },
+    "deleteConfirm": "Are you sure you want to delete article \"{title}\"?",
+    "deleteError": "Failed to delete article. Please try again.",
+    "quickPublishSuccess": "Article published successfully!",
+    "quickPublishWarning": "Caution: This article is missing a category or tags. Are you sure you want to publish it anyway?",
+    "copyLinkSuccess": "Article link copied to clipboard!",
+    "bulkApproveSuccess": "{count} articles approved successfully!",
+    "bulkUnpublishSuccess": "{count} articles unpublished successfully!",
+    "bulkDeleteSuccess": "{count} articles deleted successfully!",
+    "preview": {
+      "title": "Article Preview",
+      "titlePlaceholder": "Article Title Here",
+      "emptyPreview": "Start writing content to see the preview...",
+      "readTime": "{minutes} min read"
+    }
+  },
+  "ArticleForm": {
+    "titleLabel": "Article Title",
+    "titlePlaceholder": "Enter a catchy title...",
+    "subtitlePlaceholder": "Article Subtitle",
+    "excerptLabel": "Article Excerpt",
+    "excerptPlaceholder": "A short summary for the article list...",
+    "contentLabel": "Content",
+    "contentPlaceholder": "Write article content here...",
+    "categoryLabel": "Category",
+    "tagsLabel": "Organizational Tags",
+    "noTags": "No tags available. You can add them from Tags management.",
+    "schedulingLabel": "Schedule Publishing (Optional)",
+    "schedulingDesc": "Set a date and time to publish automatically in the future.",
+    "publishCard": "Publishing",
+    "saveAndSchedule": "Save & Schedule",
+    "saveChanges": "Save Changes",
+    "publishAsDraft": "Publish as Draft",
+    "cancel": "Cancel",
+    "featuredImage": "Featured Image",
+    "aiAssistant": {
+      "title": "AI Assistant",
+      "desc": "AI can help you improve the title or summarize the article once you write some content.",
+      "analyzeBtn": "Analyze with AI",
+      "rephraseBtn": "Rephrase Text",
+      "rephrasing": "Rephrasing...",
+      "proofreadBtn": "Professional Proofread",
+      "proofreading": "Proofreading...",
+      "proofreadResult": "Proofread Suggestion:",
+      "applyProofread": "Apply Corrections",
+      "writeFromTitle": "Write content for me from title",
+      "writing": "Writing...",
+      "translateBtn": "Translate to opposite (AR/EN)",
+      "translating": "Translating...",
+      "suggestedTitles": "Suggested Titles:",
+      "suggestedSummary": "Suggested Summary:",
+      "applySummaryHint": "Click to apply as Excerpt"
+    },
+    "seo": {
+      "title": "SEO Optimization",
+      "focusKeyword": "Focus Keyword",
+      "focusPlaceholder": "e.g. Artificial Intelligence",
+      "metaDescription": "Meta Description",
+      "metaPlaceholder": "Short description for search results...",
+      "tags": "Meta Tags (comma separated)",
+      "tagsPlaceholder": "tech, AI, future...",
+      "suggestBtn": "Suggest SEO data automatically",
+      "suggesting": "Suggesting..."
+    },
+    "social": {
+      "title": "Auto-Publish Options",
+      "toggle": "Auto-post on social platforms",
+      "desc": "When enabled, the article will be posted to X and Facebook upon approval."
+    },
+    "errors": {
+      "emptyContent": "Please write some content first for analysis.",
+      "aiFailed": "AI analysis failed.",
+      "rephraseFailed": "Rephrasing failed.",
+      "generateFailed": "Failed to generate new content.",
+      "proofreadFailed": "Proofreading failed.",
+      "translateFailed": "Translation failed.",
+      "passwordRequired": "Please write some content first for analysis.",
+      "saveFailed": "An error occurred while saving the article. Please try again."
+    },
+    "premium": {
+      "label": "Premium Content",
+      "desc": "Enable paywall for this article"
+    },
+    "actions": {
+      "viewSite": "View Site",
+      "socialMedia": "Social Media",
+      "viewHistory": "View History"
+    }
+  },
+  "ImageUpload": {
+    "uploading": "Uploading...",
+    "generating": "Generating...",
+    "changeImage": "Change Image",
+    "clickToUpload": "Click to upload a featured image",
+    "uploadLimits": "PNG, JPG, WEBP up to 5MB",
+    "library": "Library",
+    "generateAI": "Generate AI",
+    "aiModal": {
+      "title": "Generate AI Image",
+      "desc": "Describe the image you want to create for the article:",
+      "placeholder": "e.g. A dramatic futuristic city at sunset...",
+      "generateBtn": "Generate Now",
+      "cancel": "Cancel"
+    },
+    "errors": {
+      "uploadFailed": "Failed to upload image. Please try again.",
+      "aiFailed": "AI image generation failed."
+    }
+  },
+  "MediaLibrary": {
+    "title": "Select image from library",
+    "searchHint": "Search by filename or alt text...",
+    "noImages": "No matching images in library.",
+    "tabs": {
+      "library": "Media Library",
+      "upload": "Upload New"
+    },
+    "upload": {
+      "dropzone": "Drop files here or click to select",
+      "limits": "PNG, JPG, WEBP up to 10MB",
+      "success": "File uploaded successfully!",
+      "error": "Upload failed. Check file type and size."
+    }
+  },
+  "RevisionHistory": {
+    "title": "Article Revision History",
+    "noRevisions": "No revisions recorded for this article yet.",
+    "restore": "Restore this version",
+    "restoring": "Restoring...",
+    "viewChanges": "View Changes",
+    "date": "Date",
+    "author": "By",
+    "currentVersion": "Current Version",
+    "restoreConfirm": "Are you sure you want to restore this version? The current content will be replaced.",
+    "restoreError": "Failed to restore version. Please try again."
+  },
+  "SocialPreview": {
+    "title": "Social Media Preview",
+    "platform": "Platform",
+    "x": "X",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "follow": "Follow",
+    "like": "Like",
+    "share": "Share",
+    "comment": "Comment"
+  },
+  "Users": {
+    "title": "Users Management",
+    "subtitle": "Manage team members, roles, and permissions",
+    "newUser": "Add New User",
+    "searchHint": "Search users by name or email...",
+    "table": {
+      "user": "User",
+      "role": "Role",
+      "date": "Date",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active"
+    },
+    "noUsers": "No users found",
+    "deleteConfirm": "Are you sure you want to delete this user?"
+  },
+  "UserForm": {
+    "editTitle": "Edit User",
+    "addTitle": "Add New User",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter full name",
+    "email": "Email Address",
+    "password": "Password",
+    "passwordHint": "Password (leave empty to keep current)",
+    "role": "Permissions / Role",
+    "roles": {
+      "reporter": "Reporter",
+      "editor": "Editor",
+      "chief_editor": "Chief Editor",
+      "admin": "Admin",
+      "fact_checker": "Fact Checker"
+    },
+    "save": "Save Changes",
+    "add": "Add User",
+    "cancel": "Cancel",
+    "errors": {
+      "passwordRequired": "Password is required for new users",
+      "general": "Something went wrong",
+      "saveFailed": "An error occurred while saving. Please try again."
+    }
+  },
+  "Media": {
+    "title": "Media Library",
+    "subtitle": "Manage images and files uploaded to the system",
+    "uploadNew": "Upload New Image",
+    "searchHint": "Search by filename or alt text...",
+    "noMedia": "No matching media found or nothing uploaded yet.",
+    "copyLink": "Copy Link",
+    "delete": "Delete Image",
+    "deleteConfirm": "Are you sure you want to delete this image? This may affect linked articles.",
+    "errors": {
+      "uploadFailed": "Failed to upload file. Check size and type.",
+      "deleteFailed": "Deletion failed"
+    }
+  },
+  "Newsletters": {
+    "title": "Newsletters",
+    "subtitle": "Manage subscribers, newsletters and correspondence",
+    "createCampaign": "Create Campaign",
+    "tabs": {
+      "campaigns": "Email Campaigns",
+      "subscribers": "Subscribers"
+    },
+    "newCampaign": {
+      "title": "Design Professional Campaign",
+      "subjectLabel": "Email Subject",
+      "designerLabel": "Visual Content Designer",
+      "cancel": "Cancel",
+      "saveDraft": "Save Draft & Continue"
+    },
+    "campaignTable": {
+      "subject": "Subject",
+      "author": "Author",
+      "status": "Status",
+      "sentTo": "Sent to",
+      "date": "Created Date",
+      "actions": "Actions",
+      "sendNow": "Send Now",
+      "noCampaigns": "No campaigns recorded",
+      "statuses": {
+        "DRAFT": "Draft",
+        "SENT": "Sent",
+        "PENDING": "Pending",
+        "SENDING": "Sending...",
+        "FAILED": "Failed"
+      }
+    },
+    "subscriberTable": {
+      "email": "Email Address",
+      "status": "Status",
+      "tags": "Tags / Interests",
+      "date": "Subscribed Date",
+      "noSubscribers": "No subscribers currently",
+      "active": "Active",
+      "unsubscribed": "Unsubscribed"
+    },
+    "confirmSend": "Are you sure you want to send this campaign now to all subscribers?",
+    "sendSuccess": "Sent successfully (or send process started)",
+    "errors": {
+      "createFailed": "Failed to create campaign",
+      "sendFailed": "Failed to send campaign"
+    }
+  },
+  "AuditLogs": {
+    "title": "Audit Logs",
+    "subtitle": "Track all administrative modifications and actions in the system",
+    "activeMonitoring": "Active Monitoring System",
+    "searchHint": "Search in actions...",
+    "totalLogs": "Total Actions: {total}",
+    "table": {
+      "user": "User",
+      "action": "Action",
+      "entity": "Entity",
+      "details": "Details",
+      "time": "Time"
+    },
+    "system": "System",
+    "techEdit": "Technical Edit",
+    "noLogs": "No logs currently",
+    "loading": "Loading...",
+    "pagination": {
+      "prev": "Previous",
+      "next": "Next",
+      "page": "Page {page}"
+    }
+  },
+  "Settings": {
+    "title": "Settings",
+    "subtitle": "Customize dashboard and manage your profile",
+    "sections": {
+      "profile": "Personal Information",
+      "security": "Security & Password",
+      "api": "API & Integrations",
+      "language": "Language & Region"
+    },
+    "fields": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "newPassword": "Change to new password",
+      "passwordPlaceholder": "Leave blank if you don't want to change",
+      "confirmPassword": "Confirm Password",
+      "confirmPlaceholder": "Retype your password"
+    },
+    "api": {
+      "title": "API Keys & AI Services",
+      "desc": "Enter your API keys to enable AI features and global trending topics tracking.",
+      "openai": "OpenAI API Key",
+      "gemini": "Gemini API Key",
+      "twitter": "X Bearer Token",
+      "googleTrends": "Google Trends API Key (SerpApi)",
+      "placeholder": "Enter key here..."
+    },
+    "sidebar": {
+      "execute": "Execute Changes",
+      "hint": "Personal info and passwords will be saved securely and encrypted in the database.",
+      "roleTitle": "Account Role",
+      "roleHint": "Your account is registered as {role}"
+    },
+    "actions": {
+      "save": "Save Changes",
+      "saving": "Saving...",
+      "saved": "Saved Successfully"
+    },
+    "errors": {
+      "mismatch": "Passwords do not match.",
+      "tooShort": "Password must be at least 6 characters.",
+      "saveFailed": "Failed to save settings."
+    },
+    "mfa": {
+      "title": "Two-Factor Authentication (MFA)",
+      "status": "Status",
+      "enabled": "Enabled",
+      "disabled": "Disabled",
+      "setupTitle": "MFA Setup",
+      "setupDesc": "Scan this QR code with your authenticator app.",
+      "placeholder": "Enter 6-digit code",
+      "enable": "Enable MFA",
+      "disable": "Disable MFA",
+      "confirm": "Confirm & Enable",
+      "cancel": "Cancel",
+      "success": "MFA enabled successfully",
+      "error": "Invalid verification code",
+      "setupHint": "MFA adds an extra layer of security to your account."
+    }
+  },
+  "Public": {
+    "header": {
+      "title": "NexPress",
+      "searchPlaceholder": "Search articles...",
+      "dashboardLink": "Dashboard →"
+    },
+    "hero": {
+      "title": "Latest News",
+      "subtitle": "Read the latest articles and expert analysis from our editorial team"
+    },
+    "articles": {
+      "noArticles": "No published articles currently",
+      "by": "Editorial"
+    },
+    "reader": {
+      "allArticles": "All Articles",
+      "notFound": "Article not found",
+      "backToArticles": "← Back to articles",
+      "readTime": "min read",
+      "views": "views",
+      "share": "Share:",
+      "related": "Related Articles",
+      "listenToArticle": "Listen to Article",
+      "playing": "Playing...",
+      "clickToListen": "Click to listen with AI"
+    },
+    "comments": {
+      "title": "Comments",
+      "leaveComment": "Leave a comment",
+      "success": "✅ Comment submitted! It will be published after review.",
+      "name": "Name",
+      "email": "Email (will not be published)",
+      "placeholder": "Write your comment here...",
+      "submit": "Submit Comment",
+      "noComments": "No comments yet. Be the first to comment!",
+      "replyTo": "Reply to",
+      "submitReply": "Submit Reply"
+    },
+    "recommendations": {
+      "trending": "Trending Now",
+      "forYou": "Recommended For You",
+      "similar": "Similar Stories You Might Like",
+      "viewAll": "View All"
+    },
+    "paywall": {
+      "title": "This content is for subscribers only",
+      "subtitle": "Subscribe now to read the full analysis and access all our exclusive content.",
+      "button": "Browse Subscription Plans"
+    },
+    "chat": {
+      "title": "AI Assistant",
+      "askAboutArticle": "Ask about this article",
+      "placeholder": "Type your message...",
+      "greeting": "Hi! I've read the article. Ask me anything about it!"
+    }
+  },
+  "Login": {
+    "welcome": "Welcome Back",
+    "subtitle": "Sign in to access the dashboard",
+    "emailLabel": "Email Address",
+    "passwordLabel": "Password",
+    "submit": "Sign In",
+    "rememberMe": "Remember me",
+    "forgot": "Forgot password?",
+    "support": "Contact Support",
+    "noAccount": "Don't have an account?",
+    "signup": "Sign Up Now",
+    "version": "Version",
+    "error": "An error occurred during login. Please check your credentials.",
+    "engagementTrend": "Engagement Trend",
+    "categories": "Category Distribution",
+    "growth": "Subscriber Growth",
+    "topArticles": "Top Performing Articles",
+    "devices": "Device Distribution",
+    "referrers": "Traffic Referral",
+    "realtime": "Real-time Pulse",
+    "views": "Views",
+    "users": "Unique Visitors",
+    "avgReadTime": "Average Read Time",
+    "bounceRate": "Bounce Rate",
+    "engagement": "Engagement",
+    "twoFactor": {
+      "title": "Two-Factor Authentication",
+      "subtitle": "Enter the code from your authenticator app",
+      "submit": "Verify & Continue",
+      "invalid": "Invalid code, please try again"
+    }
+  },
+  "Analytics": {
+    "title": "Analytics Hub",
+    "subtitle": "Holistic view of content performance and audience engagement",
+    "overview": {
+      "totalViews": "Total Views",
+      "seoHealth": "SEO Health",
+      "activeAuthors": "Active Authors",
+      "contentScore": "Content Score"
+    },
+    "charts": {
+      "engagement": "Hourly Engagement",
+      "engagementDesc": "Average article views across 24h cycle",
+      "editorOutput": "Editor Output",
+      "editorOutputDesc": "Share of voice by author volume",
+      "publishHeatmap": "Publishing Heatmap",
+      "heatmapDesc": "Daily publishing frequency over the last 30 days",
+      "performance": "Performance"
+    },
+    "actions": {
+      "export": "Export Data (CSV)",
+      "last30Days": "Last 30 Days",
+      "fullReport": "Full Report"
+    },
+    "totalViews": "Total Views",
+    "totalSubscribers": "Total Subscribers",
+    "activeSubscribers": "Active Subscribers",
+    "totalArticles": "Total Articles",
+    "engagementTrend": "Engagement Trend",
+    "categories": "Category Distribution",
+    "growth": "Growth",
+    "topArticles": "Top Performing Articles",
+    "devices": "Device Distribution",
+    "referrers": "Traffic Referral",
+    "realtime": "Real-time Pulse",
+    "views": "Views",
+    "users": "Unique Visitors",
+    "avgReadTime": "Average Read Time",
+    "bounceRate": "Bounce Rate",
+    "engagement": "Engagement"
+  },
+  "Sites": {
+    "title": "Sites Management",
+    "subtitle": "Manage multiple news sites and their settings",
+    "newSite": "Add New Site",
+    "searchHint": "Search sites by name or domain...",
+    "table": {
+      "site": "Site",
+      "domain": "Domain",
+      "status": "Status",
+      "date": "Date",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "noSites": "No sites found",
+    "deleteConfirm": "Are you sure you want to delete this site?"
+  },
+  "SiteForm": {
+    "editTitle": "Edit Site",
+    "addTitle": "Add New Site",
+    "nameLabel": "Site Name",
+    "namePlaceholder": "e.g. Daily News",
+    "domainLabel": "Domain",
+    "domainPlaceholder": "e.g. dailynews.com",
+    "logoLabel": "Logo URL",
+    "descLabel": "Description",
+    "localeLabel": "Default Locale",
+    "isActiveLabel": "Is Active",
+    "save": "Save Changes",
+    "add": "Add Site",
+    "cancel": "Cancel",
+    "tabs": {
+      "basic": "Basic Info",
+      "integrations": "Integrations & Analytics",
+      "apiTokens": "API Keys"
+    },
+    "integrations": {
+      "googleAnalytics": "Google Analytics ID",
+      "googleAnalyticsPlaceholder": "e.g. UA-XXXXX-Y or G-XXXXXXX",
+      "socialLinks": "Social Media Links",
+      "twitter": "X",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "customScripts": "Custom Scripts",
+      "headerScript": "Header Script (e.g. Google Tag Manager)",
+      "footerScript": "Footer Script",
+      "scriptPlaceholder": "Enter script code here (HTML/JS)"
+    },
+    "apiTokens": {
+      "desc": "Set custom API keys for this site. If left blank, global settings will be used.",
+      "openai": "OpenAI API Key",
+      "gemini": "Google Gemini Key",
+      "twitter": "X Bearer Token",
+      "twitterTitle": "X (Twitter) Settings",
+      "twitterApiKey": "API Key",
+      "twitterApiKeySecret": "API Key Secret",
+      "twitterAccessToken": "Access Token",
+      "twitterAccessTokenSecret": "Access Token Secret",
+      "facebookTitle": "Facebook Settings",
+      "facebookPageId": "Page ID",
+      "facebookAccessToken": "Page Access Token",
+      "webhookTitle": "Webhook Settings",
+      "webhookUrlLabel": "Webhook Target URL",
+      "webhookPlaceholder": "https://your-api.com/webhook",
+      "googleTrends": "Google Trends (SerpApi)",
+      "stripeSecret": "Stripe Secret Key",
+      "stripeWebhook": "Stripe Webhook Secret",
+      "placeholder": "Enter custom key here...",
+      "recaptchaTitle": "Google reCAPTCHA Settings",
+      "recaptchaEnabled": "Enable reCAPTCHA",
+      "recaptchaSiteKey": "Site Key",
+      "recaptchaSecretKey": "Secret Key",
+      "customDomain": "Custom Domain",
+      "customDomainPlaceholder": "e.g. news.mybrand.com",
+      "domainVerified": "Domain Verified",
+      "domainUnverified": "Domain Unverified",
+      "verifyDomain": "Verify Domain Now",
+      "zapierWebhookUrl": "Zapier Webhook URL",
+      "googleAnalyticsId": "Google Analytics 4 (GA4) ID"
+    }
+  },
+  "TrendingNow": {
+    "title": "Trending Topics",
+    "trending": "Trending",
+    "suggestions": "AI Suggestions",
+    "useSuggestion": "Write Article",
+    "noTrends": "No trending topics found",
+    "refresh": "Refresh",
+    "volume": "Search volume: {count}",
+    "countries": {
+      "WORLD": "World",
+      "SA": "Saudi Arabia",
+      "EG": "Egypt",
+      "AE": "UAE",
+      "QA": "Qatar",
+      "KW": "Kuwait",
+      "BH": "Bahrain",
+      "OM": "Oman",
+      "JO": "Jordan",
+      "LB": "Lebanon",
+      "PS": "Palestine",
+      "IQ": "Iraq",
+      "SY": "Syria",
+      "YE": "Yemen",
+      "LY": "Libya",
+      "TN": "Tunisia",
+      "DZ": "Algeria",
+      "MA": "Morocco",
+      "SD": "Sudan",
+      "SO": "Somalia",
+      "DJ": "Djibouti",
+      "KM": "Comoros",
+      "MR": "Mauritania",
+      "US": "USA",
+      "UK": "UK",
+      "FR": "France",
+      "DE": "Germany",
+      "TR": "Turkey"
+    }
+  },
+  "ApiSettings": {
+    "title": "API & System Settings",
+    "subtitle": "Global configuration for AI models, social integration, and custom code injection.",
+    "sections": {
+      "ai": "AI Powerhouses",
+      "social": "Social Connectivity",
+      "payments": "Payment Gateways",
+      "analytics": "Analytics & Tracking",
+      "customCode": "Advanced Code Injection"
+    },
+    "fields": {
+      "openai": "OpenAI API Key",
+      "claude": "Anthropic Claude Key",
+      "gemini": "Google Gemini Key",
+      "googleTrends": "Google Trends (SerpApi)",
+      "facebook": "Facebook App ID/Secret",
+      "twitter": "X Bearer Token",
+      "instagram": "Instagram Access Token",
+      "telegram": "Telegram Bot Token",
+      "stripeSecret": "Stripe Secret Key",
+      "stripeWebhook": "Stripe Webhook Secret",
+      "gaId": "Google Analytics ID",
+      "fbPixel": "Facebook Pixel ID",
+      "headerCode": "Header Injection (head tag)",
+      "bodyCode": "Body Injection (After body tag)",
+      "footerCode": "Footer Injection (Before end of body)"
+    },
+    "placeholders": {
+      "apiKey": "sk-...",
+      "code": "Paste your HTML/JS code here..."
+    },
+    "hints": {
+      "customCodeTitle": "Important: Custom Code Injection",
+      "customCode": "These snippets will be injected globally across all managed sites. Use them for tracking pixels, custom styles, or external widgets."
+    }
+  },
+  "Forms": {
+    "title": "Forms Management",
+    "subtitle": "Create and customize forms for your sites (Gravity Forms Style)",
+    "newForm": "New Form",
+    "noForms": "No forms created yet",
+    "searchHint": "Search forms...",
+    "entriesCount": "{count} entries",
+    "status": {
+      "published": "Published",
+      "draft": "Draft"
+    },
+    "table": {
+      "title": "Form Name",
+      "entries": "Entries",
+      "status": "Status",
+      "date": "Created Date",
+      "actions": "Actions"
+    },
+    "actions": {
+      "edit": "Edit",
+      "entries": "Entries",
+      "delete": "Delete",
+      "preview": "Preview"
+    },
+    "builder": {
+      "title": "Visual Form Builder",
+      "save": "Save Design",
+      "preview": "Preview Form",
+      "addField": "Add New Field",
+      "selectSite": "Select Targeted Site",
+      "settings": "Field Settings",
+      "noFields": "Drag or click to add fields and start building your form",
+      "fieldTypes": {
+        "text": "Single Line Text",
+        "textarea": "Paragraph Text",
+        "email": "Email Address",
+        "number": "Number",
+        "select": "Drop Down",
+        "radio": "Radio Buttons",
+        "checkbox": "Checkboxes",
+        "file": "File Upload",
+        "date": "Date",
+        "phone": "Phone Number",
+        "website": "Website",
+        "time": "Time",
+        "section": "Section Break",
+        "html": "HTML / Content"
+      },
+      "placeholders": {
+        "label": "Field Label",
+        "placeholder": "Placeholder text...",
+        "required": "Required field"
+      }
+    },
+    "entries": {
+      "title": "Form Entries: {name}",
+      "noEntries": "No entries for this form yet",
+      "table": {
+        "id": "Entry ID",
+        "date": "Submitted Date",
+        "details": "Details"
+      }
+    }
+  },
+  "Tasks": {
+    "title": "Tasks Center",
+    "subtitle": "Manage workflows, deadlines, and editorial team",
+    "tasksCenter": "Tasks Center",
+    "empty": "No tasks assigned to you currently.",
+    "viewList": "List",
+    "viewBoard": "Board",
+    "newTask": "New Task",
+    "noTasks": "No tasks currently",
+    "myTasks": "My Tasks",
+    "viewAll": "View All",
+    "tasks": "Tasks",
+    "addTask": "Add Task",
+    "status": {
+      "todo": "To Do",
+      "in_progress": "In Progress",
+      "under_review": "Under Review",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "LOW": "Low",
+      "MEDIUM": "Medium",
+      "HIGH": "High",
+      "URGENT": "Urgent"
+    },
+    "spaces": "SPACES",
+    "selectList": "Select a list from the sidebar to view tasks",
+    "newFolder": "New Folder",
+    "createSpace": "Create Space",
+    "searchTasks": "Search tasks...",
+    "listView": "List",
+    "boardView": "Board"
+  },
+  "Pricing": {
+    "title": "Choose the right plan for your digital future",
+    "subtitle": "Join thousands of users getting exclusive AI-powered analytics.",
+    "monthly": "/monthly",
+    "popular": "Most Popular",
+    "securePayment": "All payments are secured by Stripe. You can cancel any time.",
+    "error": "An error occurred while starting the payment process. Please try again later.",
+    "plans": {
+      "FREE": {
+        "name": "Free",
+        "button": "Current Plan",
+        "features": [
+          "Limited daily news",
+          "Access to public articles",
+          "Community support"
+        ]
+      },
+      "BASIC": {
+        "name": "Basic",
+        "button": "Subscribe Now",
+        "features": [
+          "Ad-free experience",
+          "10 intensive AI articles",
+          "Early access to news"
+        ]
+      },
+      "PREMIUM": {
+        "name": "Premium",
+        "button": "Get Excellence",
+        "features": [
+          "Unlimited access",
+          "Exclusive analytic reports",
+          "Priority support (24/7)"
+        ]
+      }
+    }
+  },
+  "Billing": {
+    "title": "Subscription & Billing Management",
+    "noSubscription": "No active subscription",
+    "noSubscriptionDesc": "Subscribe now for unlimited access to all articles and exclusive AI-powered analytics.",
+    "browsePlans": "Browse Plans",
+    "currentPlan": "Your Current Plan",
+    "nextRenewal": "Next Renewal Date:",
+    "changePlan": "Want to change your plan?",
+    "changePlanDesc": "You can upgrade or cancel your subscription at any time.",
+    "editSubscription": "Edit Subscription"
+  },
+  "Roles": {
+    "title": "Roles & Permissions",
+    "subtitle": "Define custom roles and assign granular system permissions",
+    "newRole": "Create New Role",
+    "editRole": "Edit Role",
+    "roleName": "Role Name",
+    "roleDesc": "Description",
+    "permissions": "System Permissions",
+    "saveChanges": "Save Changes",
+    "createRole": "Create Role",
+    "cancel": "Cancel",
+    "noRoles": "No roles found",
+    "searchHint": "Search roles..."
+  },
+  "Signup": {
+    "title": "Register a New Site",
+    "subtitle": "Start your editorial journey with NexPress in minutes",
+    "personalInfo": "Personal Information",
+    "siteInfo": "Site Information",
+    "companyName": "Company / Organization Name",
+    "siteName": "Newspaper Name",
+    "domain": "Subdomain",
+    "domainPlaceholder": "e.g. news",
+    "domainAvailable": "This domain is available!",
+    "domainTaken": "This domain is already taken",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "description": "Description",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "budget": "Total Budget",
+    "submit": "Complete Registration",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "success": "Registration successful! Redirecting to login...",
+    "alreadyHaveAccount": "Already have an account?",
+    "login": "Login here"
+  },
+  "Paywall": {
+    "title": "[MISSING: Paywall.title]",
+    "description": "[MISSING: Paywall.description]",
+    "subscribeNow": "[MISSING: Paywall.subscribeNow]",
+    "login": "[MISSING: Paywall.login]"
+  },
+  "MediaEditor": {
+    "title": "[MISSING: MediaEditor.title]",
+    "aspectRatio": "[MISSING: MediaEditor.aspectRatio]",
+    "rotation": "[MISSING: MediaEditor.rotation]",
+    "effects": "[MISSING: MediaEditor.effects]",
+    "blackAndWhite": "[MISSING: MediaEditor.blackAndWhite]",
+    "rotate90": "[MISSING: MediaEditor.rotate90]",
+    "original": "[MISSING: MediaEditor.original]",
+    "confirmEdit": "[MISSING: MediaEditor.confirmEdit]",
+    "processing": "[MISSING: MediaEditor.processing]"
+  },
+  "Ads": {
+    "title": "Ads Management",
+    "subtitle": "[MISSING: Ads.subtitle]",
+    "overview": {
+      "title": "[MISSING: Ads.overview.title]",
+      "totalImpressions": "[MISSING: Ads.overview.totalImpressions]",
+      "totalClicks": "[MISSING: Ads.overview.totalClicks]",
+      "ctr": "CTR",
+      "revenue": "Revenue"
+    },
+    "tabs": {
+      "overview": "[MISSING: Ads.tabs.overview]",
+      "campaigns": "[MISSING: Ads.tabs.campaigns]",
+      "creatives": "[MISSING: Ads.tabs.creatives]",
+      "placements": "[MISSING: Ads.tabs.placements]"
+    },
+    "campaigns": {
+      "title": "Advertising Campaigns",
+      "new": "New Campaign",
+      "noCampaigns": "[MISSING: Ads.campaigns.noCampaigns]",
+      "successCreate": "[MISSING: Ads.campaigns.successCreate]",
+      "successDelete": "[MISSING: Ads.campaigns.successDelete]",
+      "successUpdate": "[MISSING: Ads.campaigns.successUpdate]",
+      "table": {
+        "name": "Campaign Name",
+        "dates": "[MISSING: Ads.campaigns.table.dates]",
+        "status": "Status",
+        "budget": "Budget",
+        "revenue": "[MISSING: Ads.campaigns.table.revenue]"
+      },
+      "form": {
+        "name": "Name",
+        "description": "[MISSING: Ads.campaigns.form.description]",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "budget": "Daily Budget",
+        "submit": "[MISSING: Ads.campaigns.form.submit]"
+      }
+    },
+    "creatives": {
+      "title": "[MISSING: Ads.creatives.title]",
+      "new": "[MISSING: Ads.creatives.new]",
+      "noCreatives": "[MISSING: Ads.creatives.noCreatives]",
+      "successCreate": "[MISSING: Ads.creatives.successCreate]",
+      "successDelete": "[MISSING: Ads.creatives.successDelete]",
+      "table": {
+        "name": "[MISSING: Ads.creatives.table.name]",
+        "type": "[MISSING: Ads.creatives.table.type]",
+        "placement": "[MISSING: Ads.creatives.table.placement]",
+        "stats": "[MISSING: Ads.creatives.table.stats]"
+      },
+      "form": {
+        "campaign": "[MISSING: Ads.creatives.form.campaign]",
+        "name": "[MISSING: Ads.creatives.form.name]",
+        "type": "[MISSING: Ads.creatives.form.type]",
+        "placement": "[MISSING: Ads.creatives.form.placement]",
+        "content": "[MISSING: Ads.creatives.form.content]"
+      }
+    },
+    "placements": {
+      "title": "[MISSING: Ads.placements.title]",
+      "header": "[MISSING: Ads.placements.header]",
+      "sidebar": "[MISSING: Ads.placements.sidebar]",
+      "inArticle": "[MISSING: Ads.placements.inArticle]",
+      "footer": "[MISSING: Ads.placements.footer]",
+      "betweenRelated": "[MISSING: Ads.placements.betweenRelated]",
+      "stickyMobile": "[MISSING: Ads.placements.stickyMobile]"
+    },
+    "charts": {
+      "performance": "[MISSING: Ads.charts.performance]"
+    },
+    "pricing": {
+      "CPC": "[MISSING: Ads.pricing.CPC]",
+      "CPM": "[MISSING: Ads.pricing.CPM]",
+      "FLAT": "[MISSING: Ads.pricing.FLAT]"
+    }
+  },
+  "Viewer": {
+    "welcome": "Welcome to Al Watan Newspaper",
+    "subtitle": "Discover the latest news and insights from our team of professional journalists.",
+    "searchTitle": "Advanced Search",
+    "searchDesc": "Find exactly what you're looking for with our powerful search tools.",
+    "readTitle": "Seamless Reading",
+    "readDesc": "Enjoy a clean and responsive reading experience on any device.",
+    "trendingTitle": "Trending Topics",
+    "trendingDesc": "Stay up to date with the most discussed topics in the region."
+  }
+}

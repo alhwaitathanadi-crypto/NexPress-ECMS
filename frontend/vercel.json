@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "trailingSlash": false,
+  "regions": ["cdg1"],
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://api-render-url-placeholder.onrender.com/api/:path*"
+    }
+  ]
+}

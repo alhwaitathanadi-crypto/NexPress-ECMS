@@ -1,0 +1,331 @@
+
+> backend@0.0.1 lint
+> eslint "{src,apps,libs,test}/**/*.ts" --fix
+
+
+/Users/ahmedmohammed/news-dashboard/backend/src/app.module.ts
+  153:15  error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+  158:17  error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/articles/articles-stats.controller.ts
+  1:38  error  'Query' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/articles/articles.controller.ts
+   13:3   error    'HttpStatus' is defined but never used                                                                                       @typescript-eslint/no-unused-vars
+  135:7   warning  Unsafe argument of type `any` assigned to a parameter of type `Partial<Article> & { tagIds?: string[] | undefined; }`        @typescript-eslint/no-unsafe-argument
+  217:44  warning  Unsafe argument of type error typed assigned to a parameter of type `Partial<Article> & { tagIds?: string[] | undefined; }`  @typescript-eslint/no-unsafe-argument
+
+/Users/ahmedmohammed/news-dashboard/backend/src/articles/articles.service.ts
+  350:7   warning  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+  385:11  error    Unsafe assignment of an `any` value                                                                                                                                 @typescript-eslint/no-unsafe-assignment
+  387:33  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  387:40  error    Unsafe member access .totalViews on an `any` value                                                                                                                  @typescript-eslint/no-unsafe-member-access
+  469:21  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  469:26  error    Unsafe member access .day on an `any` value                                                                                                                         @typescript-eslint/no-unsafe-member-access
+  470:22  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  470:27  error    Unsafe member access .hour on an `any` value                                                                                                                        @typescript-eslint/no-unsafe-member-access
+  471:23  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  471:28  error    Unsafe member access .count on an `any` value                                                                                                                       @typescript-eslint/no-unsafe-member-access
+  495:7   error    Unsafe assignment of an `any` value                                                                                                                                 @typescript-eslint/no-unsafe-assignment
+  598:70  error    Unsafe member access .message on an `any` value                                                                                                                     @typescript-eslint/no-unsafe-member-access
+  633:7   error    Unsafe assignment of an `any` value                                                                                                                                 @typescript-eslint/no-unsafe-assignment
+  633:18  error    Unsafe member access .name on an `any` value                                                                                                                        @typescript-eslint/no-unsafe-member-access
+  634:26  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  634:31  error    Unsafe member access .articlesCount on an `any` value                                                                                                               @typescript-eslint/no-unsafe-member-access
+  635:23  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  635:28  error    Unsafe member access .totalViews on an `any` value                                                                                                                  @typescript-eslint/no-unsafe-member-access
+  680:22  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  680:27  error    Unsafe member access .hour on an `any` value                                                                                                                        @typescript-eslint/no-unsafe-member-access
+  681:23  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  681:28  error    Unsafe member access .views on an `any` value                                                                                                                       @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/articles/tasks.service.ts
+  33:9  error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/audit/audit.service.ts
+  36:7  error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/audit/interceptors/audit.interceptor.ts
+  16:11  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  17:11  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  20:47  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                   @typescript-eslint/no-unsafe-argument
+  25:9   error    Unsafe call of an `any` typed value                                                      @typescript-eslint/no-unsafe-call
+  25:13  error    Unsafe member access .includes on an `any` value                                         @typescript-eslint/no-unsafe-member-access
+  25:35  error    Unsafe call of an `any` typed value                                                      @typescript-eslint/no-unsafe-call
+  25:39  error    Unsafe member access .includes on an `any` value                                         @typescript-eslint/no-unsafe-member-access
+  33:15  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  33:28  error    Unsafe call of an `any` typed value                                                      @typescript-eslint/no-unsafe-call
+  33:32  error    Unsafe member access .split on an `any` value                                            @typescript-eslint/no-unsafe-member-access
+  33:43  error    Unsafe member access [2] on an `any` value                                               @typescript-eslint/no-unsafe-member-access
+  34:15  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  34:32  error    Unsafe member access .id on an `any` value                                               @typescript-eslint/no-unsafe-member-access
+  34:44  error    Unsafe member access .id on an `any` value                                               @typescript-eslint/no-unsafe-member-access
+  34:58  error    Unsafe member access .params on an `any` value                                           @typescript-eslint/no-unsafe-member-access
+  39:13  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  40:13  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  42:39  warning  Unsafe argument of type `any` assigned to a parameter of type `Record<string, unknown>`  @typescript-eslint/no-unsafe-argument
+  43:31  error    Unsafe member access .params on an `any` value                                           @typescript-eslint/no-unsafe-member-access
+  44:30  error    Unsafe member access .query on an `any` value                                            @typescript-eslint/no-unsafe-member-access
+  46:13  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  46:27  error    Unsafe member access .id on an `any` value                                               @typescript-eslint/no-unsafe-member-access
+  47:13  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/auth/auth.module.ts
+  20:11  error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/auth/auth.service.ts
+   1:22  error  'UnauthorizedException' is defined but never used  @typescript-eslint/no-unused-vars
+  23:15  error  'passwordHash' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  29:3   error  Async method 'login' has no 'await' expression     @typescript-eslint/require-await
+
+/Users/ahmedmohammed/news-dashboard/backend/src/auth/guards/roles.guard.ts
+  10:3  error  Async method 'canActivate' has no 'await' expression  @typescript-eslint/require-await
+
+/Users/ahmedmohammed/news-dashboard/backend/src/auth/guards/subscription.guard.ts
+  13:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  14:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  14:26  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  15:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  15:28  error    Unsafe member access .params on an `any` value                          @typescript-eslint/no-unsafe-member-access
+  16:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  16:25  error    Unsafe member access .slug on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  17:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  17:23  error    Unsafe member access .id on an `any` value                              @typescript-eslint/no-unsafe-member-access
+  21:44  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  22:47  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  32:16  error    Unsafe member access .role on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  32:41  error    Unsafe member access .role on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  36:11  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  36:16  error    Unsafe member access .id on an `any` value                              @typescript-eslint/no-unsafe-member-access
+  39:34  error    The two values in this comparison do not have a shared enum type        @typescript-eslint/no-unsafe-enum-comparison
+  43:13  error    Unsafe member access .subscriptionStatus on an `any` value              @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/auth/jwt.strategy.ts
+  21:51  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  21:59  error    Unsafe member access .sub on an `any` value                             @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/categories/categories.controller.ts
+  68:15  error  'siteId' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/comments/comments.controller.ts
+  29:57  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  29:61  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  45:43  warning  Unsafe argument of type `any` assigned to a parameter of type `User`    @typescript-eslint/no-unsafe-argument
+  45:47  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/comments/comments.service.ts
+  10:10  error  'UserRole' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/common/filters/http-exception.filter.ts
+  32:11  error  Unsafe assignment of an `any` value              @typescript-eslint/no-unsafe-assignment
+  35:29  error  Unsafe member access .message on an `any` value  @typescript-eslint/no-unsafe-member-access
+  37:11  error  Unsafe assignment of an `any` value              @typescript-eslint/no-unsafe-assignment
+  38:66  error  Unsafe member access .code on an `any` value     @typescript-eslint/no-unsafe-member-access
+  39:29  error  Unsafe member access .code on an `any` value     @typescript-eslint/no-unsafe-member-access
+  44:7   error  Unsafe assignment of an `any` value              @typescript-eslint/no-unsafe-assignment
+  45:7   error  Unsafe assignment of an `any` value              @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/forms/forms.controller.ts
+  41:37  warning  Unsafe argument of type `any` assigned to a parameter of type `Partial<Form>`  @typescript-eslint/no-unsafe-argument
+  48:41  warning  Unsafe argument of type `any` assigned to a parameter of type `Partial<Form>`  @typescript-eslint/no-unsafe-argument
+
+/Users/ahmedmohammed/news-dashboard/backend/src/forms/forms.service.ts
+  70:13  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  70:26  error    Unsafe member access .recaptchaToken on an `any` value                  @typescript-eslint/no-unsafe-member-access
+  72:9   warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  73:9   warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  82:19  error    Unsafe member access .recaptchaToken on an `any` value                  @typescript-eslint/no-unsafe-member-access
+  89:7   error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  90:7   error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/forms/recaptcha.service.ts
+   1:22  error  'HttpException' is defined but never used  @typescript-eslint/no-unused-vars
+   1:37  error  'HttpStatus' is defined but never used     @typescript-eslint/no-unused-vars
+  22:13  error  Unsafe assignment of an `any` value        @typescript-eslint/no-unsafe-assignment
+  26:7   error  Unsafe return of a value of type `any`     @typescript-eslint/no-unsafe-return
+
+/Users/ahmedmohammed/news-dashboard/backend/src/main.ts
+  106:1  warning  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+/Users/ahmedmohammed/news-dashboard/backend/src/media/dto/crop.dto.ts
+  1:32  error  'IsString' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/media/media.controller.ts
+    7:3   error    'Bind' is defined but never used                                        @typescript-eslint/no-unused-vars
+   73:61  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+   73:65  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  111:7   warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  111:11  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/media/media.service.ts
+  107:43  error  Unsafe member access .message on an `any` value  @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/newsletters/newsletters.controller.ts
+  60:7   warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  60:11  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/notifications/firebase.service.ts
+  21:15  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  23:45  warning  Unsafe argument of type `any` assigned to a parameter of type `string | ServiceAccount`  @typescript-eslint/no-unsafe-argument
+  31:87  error    Unsafe member access .message on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  43:15  error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  47:45  warning  Unsafe argument of type `any` assigned to a parameter of type `string | ServiceAccount`  @typescript-eslint/no-unsafe-argument
+  54:71  error    Unsafe member access .message on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  79:9   error    Unsafe assignment of an `any` value                                                      @typescript-eslint/no-unsafe-assignment
+  95:67  error    Unsafe member access .message on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/notifications/notifications.controller.ts
+  20:49  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  20:53  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  25:52  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  25:56  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/notifications/notifications.gateway.ts
+  26:3   error    Async method 'handleConnection' has no 'await' expression                                                                                                           @typescript-eslint/require-await
+  28:13  error    Unsafe assignment of an `any` value                                                                                                                                 @typescript-eslint/no-unsafe-assignment
+  36:13  error    Unsafe assignment of an `any` value                                                                                                                                 @typescript-eslint/no-unsafe-assignment
+  36:46  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                                                                                              @typescript-eslint/no-unsafe-argument
+  38:7   warning  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+  38:19  warning  Unsafe argument of type `any` assigned to a parameter of type `string | string[]`                                                                                   @typescript-eslint/no-unsafe-argument
+  38:27  error    Unsafe member access .sub on an `any` value                                                                                                                         @typescript-eslint/no-unsafe-member-access
+  39:14  error    'e' is defined but never used                                                                                                                                       @typescript-eslint/no-unused-vars
+  44:20  error    'client' is defined but never used                                                                                                                                  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/notifications/notifications.service.ts
+  28:63  error  Unsafe member access .message on an `any` value  @typescript-eslint/no-unsafe-member-access
+  94:9   error  Unsafe assignment of an `any` value              @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/notifications/slack.service.ts
+  38:69  error  Unsafe member access .message on an `any` value  @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/recommendations/recommendation.controller.ts
+  32:55  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  32:59  error    Unsafe member access .user on an `any` value                            @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/search/search.controller.ts
+  17:11  error    Unsafe assignment of an `any` value                                                 @typescript-eslint/no-unsafe-assignment
+  17:24  error    Unsafe member access .user on an `any` value                                        @typescript-eslint/no-unsafe-member-access
+  18:48  warning  Unsafe argument of type `any` assigned to a parameter of type `string | undefined`  @typescript-eslint/no-unsafe-argument
+
+/Users/ahmedmohammed/news-dashboard/backend/src/seed-rbac.ts
+  14:9  error  'usersService' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/seed.ts
+   5:13  error    'bcrypt' is defined but never used                                                                                                                                  @typescript-eslint/no-unused-vars
+  31:1   warning  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+/Users/ahmedmohammed/news-dashboard/backend/src/settings/settings.controller.ts
+  25:30  warning  Unsafe argument of type `any` assigned to a parameter of type `{}`  @typescript-eslint/no-unsafe-argument
+  27:58  error    Unsafe member access [key] on an `any` value                        @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/settings/settings.service.ts
+  52:7   error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+  55:50  error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/sites/decorators/site-id.decorator.ts
+  5:11  error  Unsafe assignment of an `any` value                @typescript-eslint/no-unsafe-assignment
+  6:5   error  Unsafe return of a value of type `any`             @typescript-eslint/no-unsafe-return
+  6:20  error  Unsafe member access ['siteId'] on an `any` value  @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/sites/interceptors/tenant.interceptor.ts
+   6:3   error    'BadRequestException' is defined but never used                         @typescript-eslint/no-unused-vars
+  13:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  16:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  17:15  error    Unsafe member access .headers on an `any` value                         @typescript-eslint/no-unsafe-member-access
+  17:62  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  17:70  error    Unsafe member access .hostname on an `any` value                        @typescript-eslint/no-unsafe-member-access
+  19:39  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  19:47  error    Unsafe member access .path on an `any` value                            @typescript-eslint/no-unsafe-member-access
+  25:5   error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  25:13  error    Unsafe member access ['siteId'] on an `any` value                       @typescript-eslint/no-unsafe-member-access
+  30:29  error    'hostname' is defined but never used                                    @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/sites/sites.service.spec.ts
+  3:10  error  'SitesController' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/sites/sites.service.ts
+  24:17  error  Unsafe member access .code on an `any` value  @typescript-eslint/no-unsafe-member-access
+  33:7   error  Unsafe assignment of an `any` value           @typescript-eslint/no-unsafe-assignment
+  52:17  error  Unsafe member access .code on an `any` value  @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/social/social.service.ts
+  13:11  error  'bearerToken' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  46:52  error  Unsafe member access .message on an `any` value   @typescript-eslint/no-unsafe-member-access
+  47:47  error  Unsafe assignment of an `any` value               @typescript-eslint/no-unsafe-assignment
+  47:61  error  Unsafe member access .message on an `any` value   @typescript-eslint/no-unsafe-member-access
+  77:59  error  Unsafe member access .id on an `any` value        @typescript-eslint/no-unsafe-member-access
+  78:53  error  Unsafe assignment of an `any` value               @typescript-eslint/no-unsafe-assignment
+  78:75  error  Unsafe member access .id on an `any` value        @typescript-eslint/no-unsafe-member-access
+  80:59  error  Unsafe member access .message on an `any` value   @typescript-eslint/no-unsafe-member-access
+  81:54  error  Unsafe assignment of an `any` value               @typescript-eslint/no-unsafe-assignment
+  81:68  error  Unsafe member access .message on an `any` value   @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/subscriptions/subscriptions.controller.ts
+   8:3   error    'RawBodyRequest' is defined but never used                                               @typescript-eslint/no-unused-vars
+  13:3   error    'BadRequestException' is defined but never used                                          @typescript-eslint/no-unused-vars
+  15:13  error    'express' is defined but never used                                                      @typescript-eslint/no-unused-vars
+  32:7   warning  Unsafe argument of type `any` assigned to a parameter of type `string`                   @typescript-eslint/no-unsafe-argument
+  32:11  error    Unsafe member access .user on an `any` value                                             @typescript-eslint/no-unsafe-member-access
+  44:62  warning  Unsafe argument of type `any` assigned to a parameter of type `Buffer<ArrayBufferLike>`  @typescript-eslint/no-unsafe-argument
+  44:66  error    Unsafe member access .rawBody on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  57:7   warning  Unsafe argument of type `any` assigned to a parameter of type `Buffer<ArrayBufferLike>`  @typescript-eslint/no-unsafe-argument
+  57:11  error    Unsafe member access .rawBody on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  66:60  warning  Unsafe argument of type `any` assigned to a parameter of type `string`                   @typescript-eslint/no-unsafe-argument
+  66:64  error    Unsafe member access .user on an `any` value                                             @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/subscriptions/subscriptions.service.ts
+   40:9   error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+   51:38  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+   57:13  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+   57:48  error    Unsafe member access .stripeSecret on an `any` value                    @typescript-eslint/no-unsafe-member-access
+   59:27  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+   59:40  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+   60:14  error    'e' is defined but never used                                           @typescript-eslint/no-unused-vars
+  105:14  error    'error' is defined but never used                                       @typescript-eslint/no-unused-vars
+  126:34  error    Unsafe member access .stripeWebhook on an `any` value                   @typescript-eslint/no-unsafe-member-access
+  127:9   error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  127:46  error    Unsafe member access .stripeWebhook on an `any` value                   @typescript-eslint/no-unsafe-member-access
+  183:9   error    The two values in this comparison do not have a shared enum type        @typescript-eslint/no-unsafe-enum-comparison
+
+/Users/ahmedmohammed/news-dashboard/backend/src/tags/tags.controller.ts
+  11:3  error  'BadRequestException' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/tasks/dto/task-query.dto.ts
+   6:3  error  'IsArray' is defined but never used     @typescript-eslint/no-unused-vars
+  20:5  error  Unsafe return of a value of type `any`  @typescript-eslint/no-unsafe-return
+  28:5  error  Unsafe return of a value of type `any`  @typescript-eslint/no-unsafe-return
+
+/Users/ahmedmohammed/news-dashboard/backend/src/tasks/tasks.service.ts
+  42:13  error  Unsafe member access .status on an `any` value      @typescript-eslint/no-unsafe-member-access
+  45:13  error  Unsafe member access .priority on an `any` value    @typescript-eslint/no-unsafe-member-access
+  47:27  error  Unsafe member access .assigneeId on an `any` value  @typescript-eslint/no-unsafe-member-access
+  48:21  error  Unsafe member access .type on an `any` value        @typescript-eslint/no-unsafe-member-access
+  49:23  error  Unsafe member access .listId on an `any` value      @typescript-eslint/no-unsafe-member-access
+  50:26  error  Unsafe member access .articleId on an `any` value   @typescript-eslint/no-unsafe-member-access
+  52:13  error  Unsafe member access .title on an `any` value       @typescript-eslint/no-unsafe-member-access
+  56:7   error  Unsafe assignment of an `any` value                 @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/trends/trends.service.ts
+   89:60  error  Unsafe member access .message on an `any` value             @typescript-eslint/no-unsafe-member-access
+   93:3   error  Async method 'fetchGoogleTrends' has no 'await' expression  @typescript-eslint/require-await
+  160:3   error  Async method 'fetchXTrends' has no 'await' expression       @typescript-eslint/require-await
+  173:45  error  Unsafe member access .message on an `any` value             @typescript-eslint/no-unsafe-member-access
+  201:7   error  Unsafe assignment of an `any` value                         @typescript-eslint/no-unsafe-assignment
+
+/Users/ahmedmohammed/news-dashboard/backend/src/users/entities/user.entity.ts
+  14:3  error  'SubscriptionTier' is defined but never used    @typescript-eslint/no-unused-vars
+  15:3  error  'SubscriptionStatus' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/ahmedmohammed/news-dashboard/backend/src/users/guards/subscription.guard.ts
+  24:11  error  Unsafe assignment of an `any` value                         @typescript-eslint/no-unsafe-assignment
+  29:12  error  Unsafe member access .role on an `any` value                @typescript-eslint/no-unsafe-member-access
+  30:12  error  Unsafe member access .subscriptionTier on an `any` value    @typescript-eslint/no-unsafe-member-access
+  37:12  error  Unsafe member access .subscriptionTier on an `any` value    @typescript-eslint/no-unsafe-member-access
+  38:12  error  Unsafe member access .subscriptionStatus on an `any` value  @typescript-eslint/no-unsafe-member-access
+
+/Users/ahmedmohammed/news-dashboard/backend/src/users/users.controller.ts
+  16:10  error  'RequestWithUser' is defined but never used     @typescript-eslint/no-unused-vars
+  52:33  error  Unsafe member access .roleId on an `any` value  @typescript-eslint/no-unsafe-member-access
+
+✖ 226 problems (181 errors, 45 warnings)
+

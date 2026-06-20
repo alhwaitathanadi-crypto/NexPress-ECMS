@@ -1,0 +1,38 @@
+#!/bin/sh
+
+echo ""
+echo "🚀 Pre-push checks — preventing broken Vercel builds..."
+echo ""
+
+# Navigate to frontend directory if running from root
+if [ -d "frontend" ]; then
+  cd frontend
+fi
+
+echo "1️⃣  TypeScript check..."
+npx tsc --noEmit
+if [ $? -ne 0 ]; then
+  echo ""
+  echo "❌ PUSH BLOCKED: TypeScript errors detected."
+  echo "   Fix all errors then try again: npx tsc --noEmit"
+  echo ""
+  exit 1
+fi
+echo "   ✅ TypeScript OK"
+echo ""
+
+echo "2️⃣  Next.js build check..."
+npm run build
+if [ $? -ne 0 ]; then
+  echo ""
+  echo "❌ PUSH BLOCKED: Next.js build failed."
+  echo "   This would have broken your Vercel deployment."
+  echo "   Fix the build errors then try again."
+  echo ""
+  exit 1
+fi
+echo "   ✅ Build OK"
+echo ""
+
+echo "✅ All checks passed — pushing to origin..."
+echo ""

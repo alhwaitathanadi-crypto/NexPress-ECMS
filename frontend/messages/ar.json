@@ -1,0 +1,1244 @@
+{
+  "Sidebar": {
+    "brandName": "NexPress",
+    "dashboard": "لوحة التحكم",
+    "contentGroup": "المحتوى",
+    "publishingGroup": "النشر والتفاعل",
+    "commerceGroup": "التجارة",
+    "toolsGroup": "الأدوات",
+    "systemGroup": "النظام",
+    "articles": "المقالات",
+    "authors": "الكتاب",
+    "tags": "الوسوم",
+    "categories": "التصنيفات",
+    "media": "مكتبة الوسائط",
+    "subscribers": "المشتركين",
+    "newsletters": "النشرات البريدية",
+    "auditLogs": "سجل العمليات",
+    "rolesManagement": "الصلاحيات",
+    "settings": "الإعدادات",
+    "analytics": "التحليلات",
+    "sites": "المواقع",
+    "forms": "النماذج",
+    "users": "المستخدمين",
+    "apiSettings": "الربط",
+    "tasks": "مركز المهام",
+    "ads": "الإعلانات",
+    "comments": "التعليقات",
+    "subscriptions": "الاشتراكات والفوترة",
+    "aiLab": "مختبر الذكاء الاصطناعي",
+    "seo": "أدوات السيو",
+    "support": "الدعم والمساعدة",
+    "commentStatus": {
+      "PENDING": "قيد المراجعة",
+      "APPROVED": "منشور",
+      "REJECTED": "مرفوض",
+      "SPAM": "مزعج (Spam)"
+    },
+    "profile": "الملف الشخصي",
+    "siteSettings": "إعدادات الموقع",
+    "logout": "تسجيل الخروج",
+    "roles": {
+      "admin": "مسؤول",
+      "editor": "محرر",
+      "user": "مستخدم"
+    }
+  },
+  "Header": {
+    "notifications": "الإشعارات",
+    "markAllRead": "تحديد الكل كمقروء",
+    "noNotifications": "لا توجد إشعارات لعرضها",
+    "deleteNotification": "حذف الإشعار",
+    "switchLanguage": "تبديل اللغة",
+    "roles": {
+      "admin": "مسؤول",
+      "editor": "محرر",
+      "user": "مستخدم"
+    },
+    "menu": {
+      "profile": "الملف الشخصي",
+      "settings": "إعدادات الحساب",
+      "logout": "تسجيل الخروج"
+    },
+    "viewAll": "مشاهدة كل التنبيهات",
+    "unread": "تنبيهات غير مقروءة",
+    "types": {
+      "article_status": "حالة المقال",
+      "article_comment": "تعليق جديد",
+      "system_alert": "تنبيه النظام"
+    },
+    "nav": {
+      "newArticle": "مقال جديد",
+      "dashboard": "لوحة التحكم",
+      "hub": "مركز المميزات",
+      "articles": "المقالات",
+      "authors": "الكتاب",
+      "tags": "الوسوم",
+      "categories": "التصنيفات",
+      "media": "الوسائط",
+      "newsletters": "النشرات",
+      "analytics": "التحليلات",
+      "tasks": "المهام",
+      "ads": "الإعلانات",
+      "forms": "النماذج",
+      "settings": "الإعدادات",
+      "users": "المستخدمين",
+      "roles": "الصلاحيات",
+      "sites": "المواقع",
+      "api": "الربط (API)",
+      "audit": "سجلات التدقيق",
+      "more": "المزيد",
+      "support": "الدعم الفني",
+      "subscriptions": "الاشتراكات",
+      "aiLab": "مختبر الذكاء الاصطناعي",
+      "seo": "تحسين محركات البحث",
+      "comments": "التعليقات",
+      "groups": {
+        "content": "المحتوى",
+        "publishing": "النشر",
+        "commerce": "التجارة",
+        "tools": "الأدوات"
+      }
+    },
+    "search": {
+      "placeholder": "البحث في المقالات، الكتاب، الوسائط، الأوسمة...",
+      "noResults": "لا توجد نتائج لـ \"{query}\"",
+      "articles": "المقالات",
+      "authors": "الكتاب",
+      "media": "الوسائط",
+      "tags": "الأوسمة",
+      "advancedFilters": "فلترة متقدمة",
+      "dateRange": "النطاق الزمني",
+      "category": "التصنيف",
+      "type": "النوع",
+      "all": "الكل"
+    }
+  },
+  "Dashboard": {
+    "title": "نظرة عامة",
+    "description": "نظرة سريعة على أداء مقالاتك ونشاط فريق العمل اليوم.",
+    "statsGrid": "شبكة الإحصائيات",
+    "newArticle": "مقال جديد",
+    "resetLayout": "إعادة تعيين التخطيط",
+    "confirmReset": "هل أنت متأكد من إعادة تعيين تخطيط لوحة التحكم؟ سيتم فقدان ترتيب الويدجت الحالي.",
+    "addWidget": "إضافة ويدجت",
+    "noRemovedWidgets": "جميع الودجت نشطة حالياً ولا توجد عناصر لإضافتها.",
+    "minimize": "تصغير",
+    "maximize": "تكبير",
+    "remove": "إزالة من اللوحة",
+    "viewAllFeatures": "مركز المنصة",
+    "totalArticles": "إجمالي المقالات",
+    "publishedToday": "نشر اليوم",
+    "pendingReview": "بانتظار المراجعة",
+    "myTasks": "مهامي",
+    "trending": "رائج الآن",
+    "topArticles": "أهم المقالات",
+    "avgAiscore": "متوسط جودة AI",
+    "viewsToday": "مشاهدات اليوم",
+    "activeEditors": "المحررين النشطين",
+    "recentArticles": "آخر المقالات",
+    "noArticles": "لا توجد مقالات لعرضها",
+    "byAuthor": "بواسطة {author}",
+    "units": {
+      "view": "مشاهدة",
+      "article": "مقال"
+    },
+    "comparison": "مقارنة بالشهر الماضي",
+    "viewAll": "عرض الكل",
+    "activity": {
+      "title": "النشاط الأخير",
+      "noActivity": "لا يوجد نشاط مؤخرا",
+      "updated": "قام {author} بتحديث: {title}"
+    },
+    "charts": {
+      "articlesOverTime": "المقالات عبر الزمن",
+      "statusDistribution": "توزيع الحالات",
+      "articlesByCategory": "المقالات حسب التصنيف",
+      "last30Days": "آخر 30 يوم",
+      "uncategorized": "بدون تصنيف",
+      "editorialHeatmap": "خريطة النشاط التحريري",
+      "heatmapDescription": "توزيع النشاط التحريري خلال ساعات الأيام السبعة",
+      "peakEngagement": "ذروة تفاعل الجمهور",
+      "editorProductivity": "إنتاجية المحررين",
+      "noData": "لا توجد بيانات كافية لعرض الرسم البياني حالياً",
+      "noDataSimple": "لا توجد بيانات"
+    },
+    "widgets": {
+      "count_suffix": "ويدجت",
+      "chart-area": "المقالات عبر الزمن",
+      "chart-pie": "توزيع الحالات",
+      "chart-bar": "المقالات حسب التصنيف",
+      "heatmap": "خريطة النشاط التحريري",
+      "productivity": "إنتاجية المحررين",
+      "peak-engagement": "ذروة تفاعل الجمهور",
+      "top-articles": "أهم المقالات",
+      "my-tasks": "مهامي الحالية",
+      "trending": "رائج الآن",
+      "recent-articles": "آخر المقالات",
+      "social-media-stats": "إحصائيات التواصل الاجتماعي",
+      "legend": {
+        "low": "منخفض",
+        "medium": "متوسط",
+        "high": "مرتفع",
+        "veryHigh": "مرتفع جداً"
+      }
+    },
+    "performance": "الأداء",
+    "statuses": {
+      "DRAFT": "مسودة",
+      "PUBLISHED": "تم النشر",
+      "PENDING_REVIEW": "قيد المراجعة",
+      "SCHEDULED": "مجدول"
+    },
+    "roles": {
+      "admin": "المدير",
+      "editor": "محرر",
+      "reporter": "مراسل"
+    },
+    "engagement": "التفاعل"
+  },
+  "Common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "prev": "السابق",
+    "next": "التالي",
+    "loading": "جاري التحميل...",
+    "success": "تمت العملية بنجاح",
+    "error": "حدث خطأ ما",
+    "admin": "المدير",
+    "uncategorized": "غير مصنف"
+  },
+  "Categories": {
+    "title": "التصنيفات",
+    "subtitle": "إدارة تصنيفات المقالات والأخبار",
+    "addCategory": "إضافة تصنيف",
+    "noCategories": "لا توجد تصنيفات",
+    "noCategoriesSub": "ابدأ بإنشاء تصنيف لتنظيم مقالاتك",
+    "createNew": "إنشاء تصنيف جديد",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا التصنيف؟",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "modal": {
+      "editTitle": "تعديل التصنيف",
+      "createTitle": "تصنيف جديد",
+      "nameLabel": "اسم التصنيف",
+      "namePlaceholder": "مثال: سياسة، رياضة، تكنولوجيا...",
+      "colorLabel": "لون التصنيف",
+      "descLabel": "وصف (اختياري)",
+      "descPlaceholder": "وصف مختصر للتصنيف...",
+      "preview": "معاينة:",
+      "save": "حفظ التغييرات",
+      "create": "إنشاء"
+    }
+  },
+  "Tags": {
+    "title": "الوسوم",
+    "subtitle": "إدارة وسوم المقالات والكلمات الدلالية",
+    "addTag": "إضافة وسم",
+    "noTags": "لا توجد وسوم",
+    "noTagsSub": "ابدأ بإنشاء وسوم لتسهيل الوصول لمقالاتك",
+    "createNew": "إنشاء وسم جديد",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا الوسم؟",
+    "articlesCount": "{count} مقال",
+    "cancel": "إلغاء",
+    "modal": {
+      "createTitle": "إنشاء وسم جديد",
+      "editTitle": "تعديل الوسم",
+      "nameLabel": "اسم الوسم",
+      "namePlaceholder": "مثال: سياسة، تكنولوجيا...",
+      "descLabel": "الوصف",
+      "descPlaceholder": "أضف وصفاً مختصراً لهذا الوسم...",
+      "save": "حفظ التغييرات",
+      "create": "إنشاء الوسم",
+      "preview": "معاينة"
+    }
+  },
+  "Authors": {
+    "title": "الكتاب",
+    "subtitle": "إدارة قائمة كتاب المقالات والمساهمين",
+    "addAuthor": "إضافة كاتب",
+    "noAuthors": "لا يوجد كتاب مسجلين",
+    "noAuthorsSub": "ابدأ بإضافة كتاب ليتمكنوا من كتابة المقالات",
+    "createNew": "إنشاء كاتب جديد",
+    "deleteConfirm": "هل أنت متأكد من حذف الكاتب \"{name}\"؟",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "cancel": "إلغاء",
+    "modal": {
+      "editTitle": "تعديل بيانات الكاتب",
+      "createTitle": "كاتب جديد",
+      "nameLabel": "اسم الكاتب",
+      "namePlaceholder": "أدخل اسم الكاتب الكامل...",
+      "save": "حفظ التغييرات",
+      "create": "إضافة الكاتب",
+      "socialTitle": "روابط التواصل الاجتماعي",
+      "twitter": "رابط حساب X (تويتر سابقاً)",
+      "x": "رابط حساب X",
+      "facebook": "رابط فيسبوك",
+      "instagram": "رابط إنستغرام",
+      "linkedin": "رابط لينكد إن",
+      "tiktok": "رابط تيك توك",
+      "youtube": "رابط قناة يوتيوب",
+      "website": "الموقع الإلكتروني"
+    }
+  },
+  "Articles": {
+    "title": "المقالات",
+    "subtitle": "إدارة ونشر المحتوى الخاص بك",
+    "newArticle": "مقال جديد",
+    "noArticles": "لم يتم العثور على مقالات",
+    "advancedFilter": "فلترة متقدمة",
+    "table": {
+      "image": "الصورة",
+      "title": "العنوان",
+      "category": "التصنيف",
+      "author": "الكاتب",
+      "status": "الحالة",
+      "views": "المشاهدات",
+      "date": "التاريخ",
+      "actions": "الإجراءات",
+      "page": "الصفحة"
+    },
+    "statuses": {
+      "all": "جميع الحالات",
+      "draft": "مسودة",
+      "pending": "قيد المراجعة",
+      "approved": "معتمد",
+      "rejected": "مرفوض",
+      "published": "منشور",
+      "published_state": "تم النشر",
+      "scheduled": "مجدول"
+    },
+    "filters": {
+      "category": "التصنيف",
+      "tag": "الوسوم",
+      "author": "الكاتب",
+      "dateFrom": "التاريخ من",
+      "dateTo": "التاريخ إلى",
+      "all": "الكل"
+    },
+    "actions": {
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "import": "استيراد ووردبريس",
+      "quickPublish": "نشر سريع",
+      "copyLink": "نسخ رابط المعاينة",
+      "bulkApprove": "اعتماد المحدد",
+      "bulkUnpublish": "إلغاء نشر المحدد",
+      "bulkDelete": "حذف المحدد",
+      "performance": "الأداء"
+    },
+    "mobile": {
+      "viewDetails": "عرض التفاصيل",
+      "actions": "إجراءات سريعة"
+    },
+    "deleteConfirm": "هل أنت متأكد من حذف المقال \"{title}\"؟",
+    "deleteError": "فشل حذف المقال. يرجى المحاولة مرة أخرى.",
+    "quickPublishSuccess": "تم نشر المقال بنجاح!",
+    "quickPublishWarning": "تنبيه: هذا المقال يفتقد لتصنيف أو وسوم. هل أنت متأكد من رغبتك في النشر على أي حال؟",
+    "copyLinkSuccess": "تم نسخ رابط المقال إلى الحافظة!",
+    "bulkApproveSuccess": "تم اعتماد {count} مقالات بنجاح!",
+    "bulkUnpublishSuccess": "تم إلغاء نشر {count} مقالات بنجاح!",
+    "bulkDeleteSuccess": "تم حذف {count} مقالات بنجاح!",
+    "preview": {
+      "title": "معاينة المقال",
+      "titlePlaceholder": "عنوان المقال يظهر هنا",
+      "emptyPreview": "ابدأ بكتابة المحتوى لرؤية المعاينة...",
+      "readTime": "{minutes} دقائق للقراءة"
+    }
+  },
+  "ArticleForm": {
+    "titleLabel": "عنوان المقال",
+    "titlePlaceholder": "أدخل عنواناً جذاباً للمقال...",
+    "subtitlePlaceholder": "عنوان فرعي للمقال",
+    "excerptLabel": "ملخص المقال (Excerpt)",
+    "excerptPlaceholder": "ملخص قصير يظهر في قائمة المقالات...",
+    "contentLabel": "المحتوى",
+    "contentPlaceholder": "اكتب محتوى المقال هنا...",
+    "categoryLabel": "التصنيف",
+    "tagsLabel": "الوسوم التنظيمية",
+    "noTags": "لا توجد وسوم متاحة. يمكن إضافتها من إدارة الوسوم.",
+    "schedulingLabel": "جدولة النشر (اختياري)",
+    "schedulingDesc": "حدد تاريخ ووقت ليتم نشر المقال تلقائياً في المستقبل.",
+    "publishCard": "نشر المراجعة",
+    "saveAndSchedule": "حفظ وجدولة",
+    "saveChanges": "حفظ التغييرات",
+    "publishAsDraft": "نشر كمسودة",
+    "cancel": "إلغاء",
+    "featuredImage": "الصورة البارزة",
+    "aiAssistant": {
+      "title": "مساعد الذكاء الاصطناعي",
+      "desc": "يمكن للذكاء الاصطناعي مساعدتك في تحسين العنوان أو تلخيص المقال بمجرد كتابة المحتوى.",
+      "analyzeBtn": "تحليل النص بالذكاء الاصطناعي",
+      "rephraseBtn": "إعادة صياغة النص",
+      "rephrasing": "جاري إعادة الصياغة...",
+      "proofreadBtn": "التدقيق اللغوي الاحترافي",
+      "proofreading": "جاري التدقيق...",
+      "proofreadResult": "اقتراح التدقيق اللغوي:",
+      "applyProofread": "تطبيق التصحيحات",
+      "writeFromTitle": "اكتب مقالاً كاملاً من العنوان",
+      "writing": "جاري الكتابة...",
+      "translateBtn": "ترجمة للمقابل (EN/AR)",
+      "translating": "جاري الترجمة...",
+      "suggestedTitles": "العناوين المقترحة:",
+      "suggestedSummary": "ملخص مقترح:",
+      "applySummaryHint": "اضغط لتطبيق الملخص كـ Excerpt"
+    },
+    "seo": {
+      "title": "تحسين محركات البحث (SEO)",
+      "focusKeyword": "الكلمة المفتاحية الرئيسية",
+      "focusPlaceholder": "مثال: الذكاء الاصطناعي",
+      "metaDescription": "وصف الميتا (Meta Description)",
+      "metaPlaceholder": "وصف مختصر يظهر في نتائج البحث...",
+      "tags": "الكلمات الدلالية (مفصولة بفاصلة)",
+      "tagsPlaceholder": "تقنية، ذكاء اصطناعي، مستقبل...",
+      "suggestBtn": "اقتراح الكلمات والدلالات آلياً",
+      "suggesting": "جاري الاقتراح..."
+    },
+    "social": {
+      "title": "خيارات النشر التلقائي",
+      "toggle": "نشر تلقائي على منصات التواصل",
+      "desc": "عند تفعيل هذا الخيار، سيتم نشر المقال تلقائياً على X وفيسبوك فور اعتماده ونشره."
+    },
+    "errors": {
+      "emptyContent": "يرجى كتابة بعض المحتوى أولاً للتحليل.",
+      "aiFailed": "فشل تحليل الذكاء الاصطناعي.",
+      "rephraseFailed": "فشلت إعادة الصياغة.",
+      "generateFailed": "فشل إنشاء المحتوى.",
+      "proofreadFailed": "فشل التدقيق اللغوي.",
+      "translateFailed": "فشلت الترجمة الآلية.",
+      "passwordRequired": "يرجى كتابة بعض المحتوى أولاً للتحليل.",
+      "saveFailed": "حدث خطأ أثناء حفظ المقال. يرجى المحاولة مرة أخرى."
+    },
+    "premium": {
+      "label": "محتوى مميز (Premium)",
+      "desc": "تفعيل جدار الحماية (Paywall) لهذا المقال"
+    },
+    "actions": {
+      "viewSite": "معاينة الموقع",
+      "socialMedia": "سوشيال ميديا",
+      "viewHistory": "عرض السجل"
+    }
+  },
+  "ImageUpload": {
+    "uploading": "جاري الرفع...",
+    "generating": "جاري التوليد...",
+    "changeImage": "تغيير الصورة",
+    "clickToUpload": "اضغط لرفع صورة بارزة",
+    "uploadLimits": "PNG, JPG, WEBP حتى 5MB",
+    "library": "المكتبة",
+    "generateAI": "توليد AI",
+    "aiModal": {
+      "title": "توليد صورة بالذكاء الاصطناعي",
+      "desc": "صف الصورة التي تريد إنشاؤها للمقال:",
+      "placeholder": "مثال: صورة درامية لمدينة مستقبلية وقت الغروب...",
+      "generateBtn": "توليد الآن",
+      "cancel": "إلغاء"
+    },
+    "errors": {
+      "uploadFailed": "فشل رفع الصورة. يرجى المحاولة مرة أخرى.",
+      "aiFailed": "فشل توليد الصورة بالذكاء الاصطناعي."
+    }
+  },
+  "MediaLibrary": {
+    "title": "اختر صورة من المكتبة",
+    "searchHint": "ابحث باسم الملف أو النص البديل...",
+    "noImages": "لا توجد صور متطابقة في المكتبة.",
+    "tabs": {
+      "library": "مكتبة الصور",
+      "upload": "رفع ملفات جديدة"
+    },
+    "upload": {
+      "dropzone": "اسحب الملفات هنا أو اضغط للاختيار",
+      "limits": "PNG, JPG, WEBP حتى 10MB",
+      "success": "تم رفع الملف بنجاح!",
+      "error": "فشل الرفع. يرجى التأكد من نوع وحجم الملف."
+    }
+  },
+  "RevisionHistory": {
+    "title": "سجل تعديلات المقال",
+    "noRevisions": "لا يوجد سجل تعديلات لهذا المقال بعد.",
+    "restore": "استعادة هذه النسخة",
+    "restoring": "جاري الاستعادة...",
+    "viewChanges": "عرض التغييرات",
+    "date": "التاريخ",
+    "author": "بواسطة",
+    "currentVersion": "النسخة الحالية",
+    "restoreConfirm": "هل أنت متأكد من استعادة هذه النسخة؟ سيتم استبدال المحتوى الحالي.",
+    "restoreError": "فشل استعادة النسخة. يرجى المحاولة مرة أخرى."
+  },
+  "SocialPreview": {
+    "title": "معاينة السوشيال ميديا",
+    "platform": "المنصة",
+    "x": "منصة X",
+    "facebook": "فيسبوك",
+    "instagram": "إنستغرام",
+    "follow": "متابعة",
+    "like": "إعجاب",
+    "share": "مشاركة",
+    "comment": "تعليق"
+  },
+  "Users": {
+    "title": "إدارة المستخدمين",
+    "subtitle": "إدارة أعضاء الفريق، الأدوار، والصلاحيات",
+    "newUser": "إضافة مستخدم جديد",
+    "searchHint": "البحث عن مستخدم بالاسم أو البريد الإلكتروني...",
+    "table": {
+      "user": "المستخدم",
+      "role": "الدور",
+      "date": "التاريخ",
+      "status": "الحالة",
+      "actions": "إجراءات"
+    },
+    "status": {
+      "active": "نشط"
+    },
+    "noUsers": "لم يتم العثور على مستخدمين",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا المستخدم؟"
+  },
+  "UserForm": {
+    "editTitle": "تعديل مستخدم",
+    "addTitle": "إضافة مستخدم جديد",
+    "fullName": "الاسم الكامل",
+    "fullNamePlaceholder": "أدخل الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "passwordHint": "كلمة المرور (اتركها فارغة إذا كنت لا تريد التغيير)",
+    "role": "الصلاحيات",
+    "roles": {
+      "reporter": "مراسل (Reporter)",
+      "editor": "محرر (Editor)",
+      "chief_editor": "رئيس تحرير (Chief Editor)",
+      "admin": "مدير نظام (Admin)",
+      "fact_checker": "مدقق حقائق (Fact Checker)"
+    },
+    "save": "حفظ التغييرات",
+    "add": "إضافة المستخدم",
+    "cancel": "إلغاء",
+    "errors": {
+      "passwordRequired": "كلمة المرور مطلوبة للمستخدمين الجدد",
+      "general": "حدث خطأ ما",
+      "saveFailed": "حدث خطأ أثناء حفظ المستخدم. يرجى المحاولة مرة أخرى."
+    }
+  },
+  "Media": {
+    "title": "مكتبة الوسائط",
+    "subtitle": "إدارة الصور والملفات المرفوعة على النظام",
+    "uploadNew": "رفع صورة جديدة",
+    "searchHint": "ابحث باسم الملف أو النص البديل...",
+    "noMedia": "لا توجد وسائط مطابقة لبحثك أو لم تقم برفع شيء بعد.",
+    "copyLink": "نسخ الرابط",
+    "delete": "حذف الصورة",
+    "deleteConfirm": "هل أنت متأكد من حذف هذه الصورة؟ قد يؤثر ذلك على المقالات المرتبطة بها.",
+    "errors": {
+      "uploadFailed": "فشل رفع الملف. تأكد من حجم ونوع الملف.",
+      "deleteFailed": "فشل الحذف"
+    }
+  },
+  "Newsletters": {
+    "title": "النشرات البريدية",
+    "subtitle": "إدارة المشتركين ونشرات الأخبار والمراسلات",
+    "createCampaign": "إنشاء حملة",
+    "tabs": {
+      "campaigns": "الحملات البريدية",
+      "subscribers": "المشتركون"
+    },
+    "newCampaign": {
+      "title": "تصميم حملة بريدية احترافية",
+      "subjectLabel": "عنوان الرسالة (Subject)",
+      "designerLabel": "مصمم المحتوى المرئي",
+      "cancel": "إلغاء",
+      "saveDraft": "حفظ كمسودة واستمرار"
+    },
+    "campaignTable": {
+      "subject": "العنوان",
+      "author": "الكاتب",
+      "status": "الحالة",
+      "sentTo": "أُرسلت لـ",
+      "date": "تاريخ الإنشاء",
+      "actions": "إجراءات",
+      "sendNow": "إرسال الآن",
+      "noCampaigns": "لا توجد حملات مسجلة",
+      "statuses": {
+        "DRAFT": "مسودة",
+        "SENT": "مرسلة",
+        "PENDING": "قيد المراجعة",
+        "SENDING": "جاري الإرسال...",
+        "FAILED": "فشل الإرسال"
+      }
+    },
+    "subscriberTable": {
+      "email": "البريد الإلكتروني",
+      "status": "الحالة",
+      "tags": "الاهتمامات / الوسوم",
+      "date": "تاريخ الاشتراك",
+      "noSubscribers": "لا يوجد مشتركون حالياً",
+      "active": "نشط",
+      "unsubscribed": "إلغاء اشتراك"
+    },
+    "confirmSend": "هل أنت متأكد من إرسال هذه الحملة الآن لجميع المشتركين؟",
+    "sendSuccess": "تم بنجاح الإرسال (أو بدء الإرسال)",
+    "errors": {
+      "createFailed": "فشل إنشاء الحملة",
+      "sendFailed": "فشل إرسال الحملة"
+    }
+  },
+  "AuditLogs": {
+    "title": "سجل العمليات (Audit Logs)",
+    "subtitle": "تتبع كافة التعديلات والإجراءات الإدارية في النظام",
+    "activeMonitoring": "نظام رقابة مفعل",
+    "searchHint": "البحث في العمليات...",
+    "totalLogs": "إجمالي العمليات: {total}",
+    "table": {
+      "user": "المستخدم",
+      "action": "الإجراء",
+      "entity": "الكيان",
+      "details": "التفاصيل",
+      "time": "الوقت"
+    },
+    "system": "النظام",
+    "techEdit": "تعديل تقني",
+    "noLogs": "لا توجد سجلات حالياً",
+    "loading": "جاري التحميل...",
+    "pagination": {
+      "prev": "السابق",
+      "next": "التالي",
+      "page": "صفحة {page}"
+    }
+  },
+  "Settings": {
+    "title": "الإعدادات",
+    "subtitle": "تخصيص لوحة التحكم وإدارة ملفك الشخصي",
+    "sections": {
+      "profile": "المعلومات الشخصية",
+      "security": "الأمان وكلمة المرور",
+      "api": "الربط والتحكم (API)",
+      "language": "اللغة والمنطقة"
+    },
+    "fields": {
+      "fullName": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "newPassword": "التغيير لكلمة مرور جديدة",
+      "passwordPlaceholder": "اتركه فارغاً إذا لم ترغب بالتغيير",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "confirmPlaceholder": "أعد كتابة كلمة المرور"
+    },
+    "api": {
+      "title": "مفاتيح الربط والخدمات الذكية",
+      "desc": "قم بإدخال مفاتيح API الخاصة بك لتفعيل ميزات الذكاء الاصطناعي وتتبع التريندات عالمياً.",
+      "openai": "OpenAI API Key",
+      "gemini": "Gemini API Key",
+      "twitter": "X Bearer Token",
+      "googleTrends": "Google Trends API Key (SerpApi)",
+      "placeholder": "أدخل المفتاح هنا..."
+    },
+    "sidebar": {
+      "execute": "تنفيذ التغييرات",
+      "hint": "سيتم حفظ المعلومات الشخصية وكلمات المرور فوراً في قاعدة البيانات بشكل مشفر وآمن.",
+      "roleTitle": "صلاحيات الحساب",
+      "roleHint": "حسابك مسجل بدور {role}"
+    },
+    "actions": {
+      "save": "حفظ التغييرات",
+      "saving": "جاري الحفظ...",
+      "saved": "تم الحفظ بنجاح"
+    },
+    "errors": {
+      "mismatch": "كلمات المرور لا تتطابق.",
+      "tooShort": "كلمة المرور يجب أن تتكون من 6 أحرف على الأقل.",
+      "saveFailed": "فشل حفظ الإعدادات."
+    },
+    "mfa": {
+      "title": "التحقق بخطوتين (MFA)",
+      "status": "الحالة",
+      "enabled": "مفعل",
+      "disabled": "غير مفعل",
+      "setupTitle": "إعداد التحقق بخطوتين",
+      "setupDesc": "امسح رمز QR التالي باستخدام تطبيق المصادقة الخاص بك.",
+      "placeholder": "أدخل الرمز المكون من 6 أرقام",
+      "enable": "تفعيل التحقق بخطوتين",
+      "disable": "تعطيل التحقق بخطوتين",
+      "confirm": "تأكيد وتفعيل",
+      "cancel": "إلغاء",
+      "success": "تم تفعيل التحقق بخطوتين بنجاح",
+      "error": "رمز التحقق غير صحيح",
+      "setupHint": "يضيف التحقق بخطوتين طبقة أمان إضافية لحسابك."
+    }
+  },
+  "Public": {
+    "header": {
+      "title": "NexPress",
+      "searchPlaceholder": "ابحث في المقالات...",
+      "dashboardLink": "لوحة التحكم →"
+    },
+    "hero": {
+      "title": "آخر الأخبار",
+      "subtitle": "اطلع على أحدث المقالات والتحليلات من فريق التحرير"
+    },
+    "articles": {
+      "noArticles": "لا توجد مقالات منشورة حالياً",
+      "by": "التحرير"
+    },
+    "reader": {
+      "allArticles": "جميع المقالات",
+      "notFound": "المقال غير موجود",
+      "backToArticles": "← العودة للمقالات",
+      "readTime": "دقيقة للقراءة",
+      "views": "مشاهدة",
+      "share": "شارك:",
+      "related": "مقالات ذات صلة",
+      "listenToArticle": "استمع للمقال",
+      "playing": "جارٍ التشغيل...",
+      "clickToListen": "اضغط للاستماع بصوت الذكاء الاصطناعي"
+    },
+    "comments": {
+      "title": "التعليقات",
+      "leaveComment": "اترك تعليقك",
+      "success": "✅ تم إرسال تعليقك! سيتم نشره بعد المراجعة.",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني (لن يُنشر)",
+      "placeholder": "اكتب تعليقك هنا...",
+      "submit": "إرسال التعليق",
+      "noComments": "لا توجد تعليقات بعد. كن أول من يعلق!",
+      "replyTo": "الرد على",
+      "submitReply": "إرسال الرد"
+    },
+    "recommendations": {
+      "trending": "الأكثر رواجاً الآن",
+      "forYou": "مقترح لك خصيصاً",
+      "similar": "مقالات مشابهة قد تهمك",
+      "viewAll": "عرض الكل"
+    },
+    "paywall": {
+      "title": "هذا المحتوى مخصص للمشتركين",
+      "subtitle": "اشترك الآن لتتمكن من قراءة التحليل الكامل والوصول لجميع محتوياتنا الحصرية.",
+      "button": "استعرض خطط الاشتراك"
+    },
+    "chat": {
+      "title": "المساعد الذكي",
+      "askAboutArticle": "اسأل عن هذا المقال",
+      "placeholder": "اكتب سؤالك هنا...",
+      "greeting": "أهلاً! لقد قرأت المقال. اسألني أي شيء عنه!"
+    }
+  },
+  "Login": {
+    "welcome": "مرحباً بك مجدداً",
+    "subtitle": "قم بتسجيل الدخول للوصول إلى لوحة التحكم",
+    "emailLabel": "البريد الإلكتروني",
+    "passwordLabel": "كلمة المرور",
+    "submit": "تسجيل الدخول",
+    "rememberMe": "تذكرني",
+    "forgot": "هل نسيت كلمة المرور؟",
+    "support": "تواصل مع الدعم",
+    "noAccount": "ليس لديك حساب؟",
+    "signup": "سجل الآن مجاناً",
+    "version": "الإصدار",
+    "error": "حدث خطأ أثناء تسجيل الدخول. يرجى التأكد من البيانات.",
+    "twoFactor": {
+      "title": "التحقق بخطوتين",
+      "subtitle": "أدخل الرمز من تطبيق المصادقة الخاص بك",
+      "submit": "تحقق واستمرار",
+      "invalid": "الرمز غير صحيح، يرجى المحاولة مرة أخرى"
+    },
+    "engagementTrend": "اتجاه التفاعل",
+    "categories": "التصنيفات",
+    "growth": "النمو",
+    "topArticles": "أهم المقالات",
+    "devices": "الأجهزة",
+    "referrers": "مصادر الحركة",
+    "realtime": "الوقت الفعلي",
+    "views": "المشاهدات",
+    "users": "المستخدمون",
+    "avgReadTime": "متوسط وقت القراءة",
+    "bounceRate": "معدل الارتداد",
+    "engagement": "التفاعل"
+  },
+  "Analytics": {
+    "title": "مركز التحليلات المتكامل",
+    "subtitle": "رؤية شاملة لأداء المحتوى وتفاعل الجمهور والنمو",
+    "totalViews": "إجمالي المشاهدات",
+    "totalSubscribers": "إجمالي المشتركين",
+    "activeSubscribers": "المشتركون النشطون",
+    "totalArticles": "إجمالي المقالات",
+    "engagementTrend": "تفاعل القراء",
+    "categories": "توزيع الأقسام",
+    "growth": "نمو المشتركين",
+    "topArticles": "المقالات الأكثر قراءة",
+    "devices": "الأجهزة المستخدمة",
+    "referrers": "مصادر الزيارات",
+    "realtime": "مباشر الآن",
+    "views": "المشاهدات",
+    "users": "الزوار الفريدون",
+    "avgReadTime": "متوسط وقت القراءة",
+    "bounceRate": "معدل الارتداد",
+    "engagement": "التفاعل",
+    "overview": {
+      "totalViews": "إجمالي المشاهدات",
+      "seoHealth": "صحة السيو",
+      "activeAuthors": "كتاب نشطون",
+      "contentScore": "أداء المحتوى"
+    },
+    "charts": {
+      "engagement": "التفاعل حسب الساعة",
+      "engagementDesc": "معدل زيارات المقالات على مدار اليوم",
+      "editorOutput": "إنتاجية المحررين",
+      "editorOutputDesc": "توزيع المقالات حسب المحرر",
+      "publishHeatmap": "خريطة النشر الحرارية",
+      "heatmapDesc": "سجل النشر اليومي خلال الشهر الماضي",
+      "performance": "أداء الموقع"
+    },
+    "actions": {
+      "export": "تصدير البيانات (CSV)",
+      "last30Days": "آخر 30 يوم",
+      "fullReport": "عرض التقرير الكامل"
+    }
+  },
+  "Sites": {
+    "title": "إدارة المواقع",
+    "subtitle": "إدارة المواقع الإخبارية المتعددة وإعداداتها",
+    "newSite": "إضافة موقع جديد",
+    "searchHint": "البحث عن موقع بالاسم أو النطاق...",
+    "table": {
+      "site": "الموقع",
+      "domain": "النطاق (Domain)",
+      "status": "الحالة",
+      "date": "التاريخ",
+      "actions": "إجراءات"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "noSites": "لم يتم العثور على مواقع",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا الموقع؟"
+  },
+  "SiteForm": {
+    "editTitle": "تعديل الموقع",
+    "addTitle": "إضافة موقع جديد",
+    "nameLabel": "اسم الموقع",
+    "namePlaceholder": "مثال: أخبار اليوم",
+    "domainLabel": "النطاق (Domain)",
+    "domainPlaceholder": "مثال: news.com",
+    "logoLabel": "رابط الشعار (Logo)",
+    "descLabel": "الوصف",
+    "localeLabel": "اللغة الافتراضية",
+    "isActiveLabel": "نشط",
+    "save": "حفظ التغييرات",
+    "add": "إضافة الموقع",
+    "cancel": "إلغاء",
+    "tabs": {
+      "basic": "المعلومات الأساسية",
+      "integrations": "الربط والتحليلات",
+      "apiTokens": "مفاتيح الـ API"
+    },
+    "integrations": {
+      "googleAnalytics": "Google Analytics ID",
+      "googleAnalyticsPlaceholder": "مثال: UA-XXXXX-Y أو G-XXXXXXX",
+      "socialLinks": "حسابات التواصل الاجتماعي",
+      "twitter": "X",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "customScripts": "أكواد برمجية مخصصة",
+      "headerScript": "كود Header (مثلاً: Google Tag Manager)",
+      "footerScript": "كود Footer",
+      "scriptPlaceholder": "أدخل الكود هنا (HTML/JS)"
+    },
+    "apiTokens": {
+      "desc": "قم بتعيين مفاتيح API مخصصة لهذا الموقع. إذا تركت فارغة، سيتم استخدام الإعدادات العالمية.",
+      "openai": "OpenAI API Key",
+      "gemini": "Google Gemini Key",
+      "twitter": "X Bearer Token",
+      "twitterTitle": "إعدادات X (تويتر)",
+      "twitterApiKey": "API Key",
+      "twitterApiKeySecret": "API Key Secret",
+      "twitterAccessToken": "Access Token",
+      "twitterAccessTokenSecret": "Access Token Secret",
+      "facebookTitle": "إعدادات فيسبوك",
+      "facebookPageId": "Page ID",
+      "facebookAccessToken": "Page Access Token",
+      "webhookTitle": "إعدادات الـ Webhook",
+      "webhookUrlLabel": "رابط الـ Webhook المستهدف",
+      "webhookPlaceholder": "https://your-api.com/webhook",
+      "googleTrends": "Google Trends (SerpApi)",
+      "stripeSecret": "Stripe Secret Key",
+      "stripeWebhook": "Stripe Webhook Secret",
+      "placeholder": "أدخل المفتاح المخصص هنا...",
+      "recaptchaTitle": "إعدادات Google reCAPTCHA",
+      "recaptchaEnabled": "تفعيل reCAPTCHA",
+      "recaptchaSiteKey": "Site Key",
+      "recaptchaSecretKey": "Secret Key",
+      "customDomain": "نطاق مخصص (Custom Domain)",
+      "customDomainPlaceholder": "مثال: news.mybrand.com",
+      "domainVerified": "النطاق موثق",
+      "domainUnverified": "النطاق غير موثق",
+      "verifyDomain": "توثيق النطاق الآن",
+      "zapierWebhookUrl": "رابط Zapier Webhook",
+      "googleAnalyticsId": "معرف Google Analytics 4 (GA4)"
+    }
+  },
+  "TrendingNow": {
+    "title": "المواضيع الرائجة الآن",
+    "trending": "رائج",
+    "suggestions": "مقترحات الذكاء الاصطناعي",
+    "useSuggestion": "كتابة مقال",
+    "noTrends": "لا توجد مواضيع رائجة حالياً",
+    "refresh": "تحديث",
+    "volume": "حجم البحث: {count}",
+    "countries": {
+      "WORLD": "العالم",
+      "SA": "السعودية",
+      "EG": "مصر",
+      "AE": "الإمارات",
+      "QA": "قطر",
+      "KW": "الكويت",
+      "BH": "البحرين",
+      "OM": "عمان",
+      "JO": "الأردن",
+      "LB": "لبنان",
+      "PS": "فلسطين",
+      "IQ": "العراق",
+      "SY": "سوريا",
+      "YE": "اليمن",
+      "LY": "ليبيا",
+      "TN": "تونس",
+      "DZ": "الجزائر",
+      "MA": "المغرب",
+      "SD": "السودان",
+      "SO": "الصومال",
+      "DJ": "جيبوتي",
+      "KM": "جزر القمر",
+      "MR": "موريتانيا",
+      "US": "الولايات المتحدة",
+      "UK": "المملكة المتحدة",
+      "FR": "فرنسا",
+      "DE": "ألمانيا",
+      "TR": "تركيا"
+    }
+  },
+  "ApiSettings": {
+    "title": "إعدادات الربط والـ API العالمية",
+    "subtitle": "تهيئة شاملة لمحركات الذكاء الاصطناعي، منصات التواصل، وحقن الأكواد المخصصة.",
+    "sections": {
+      "ai": "محركات الذكاء الاصطناعي",
+      "social": "التواصل الاجتماعي",
+      "payments": "بوابات الدفع",
+      "analytics": "التحليلات والمتابعة",
+      "customCode": "إدارة حقن الأكواد المتقدمة"
+    },
+    "fields": {
+      "openai": "مفتاح OpenAI",
+      "claude": "مفتاح Anthropic Claude",
+      "gemini": "مفتاح Google Gemini",
+      "googleTrends": "Google Trends (SerpApi)",
+      "facebook": "Facebook App ID/Secret",
+      "twitter": "مفتاح X",
+      "instagram": "Instagram Access Token",
+      "telegram": "Telegram Bot Token",
+      "stripeSecret": "Stripe Secret Key",
+      "stripeWebhook": "Stripe Webhook Secret",
+      "gaId": "معرف Google Analytics",
+      "fbPixel": "معرف Facebook Pixel",
+      "headerCode": "حقن في الهيدر (وسم head)",
+      "bodyCode": "حقن في بداية الـ Body",
+      "footerCode": "حقن في الفوتر (نهاية الـ Body)"
+    },
+    "placeholders": {
+      "apiKey": "أدخل المفتاح هنا...",
+      "code": "قم بلصق الكود (HTML/JS) هنا..."
+    },
+    "hints": {
+      "customCodeTitle": "تنبيه: حقن الأكواد المخصصة",
+      "customCode": "سيتم حقن هذه الأكواد في جميع المواقع المدارة عالمياً. استخدمها لإضافة Pixel أو خدمات تتبع خارجية."
+    }
+  },
+  "Forms": {
+    "title": "إدارة النماذج",
+    "subtitle": "إنشاء وتخصيص نماذج مخصصة لموقعك (مثل Gravity Forms)",
+    "newForm": "نموذج جديد",
+    "noForms": "لا توجد نماذج منشأة حالياً",
+    "searchHint": "البحث في النماذج...",
+    "entriesCount": "{count} رد",
+    "status": {
+      "published": "منشور",
+      "draft": "مسودة"
+    },
+    "table": {
+      "title": "اسم النموذج",
+      "entries": "عدد الردود",
+      "status": "الحالة",
+      "date": "تاريخ الإنشاء",
+      "actions": "إجراءات"
+    },
+    "actions": {
+      "edit": "تعديل",
+      "entries": "الردود",
+      "delete": "حذف",
+      "preview": "معاينة"
+    },
+    "builder": {
+      "title": "منشئ النماذج المرئي",
+      "selectSite": "اختر الموقع",
+      "save": "حفظ التصميم",
+      "preview": "معاينة النموذج",
+      "addField": "إضافة حقل جديد",
+      "settings": "إعدادات الحقل",
+      "noFields": "اسحب الحقول أو اضغط لإضافتها هنا لبناء النموذج",
+      "fieldTypes": {
+        "text": "نص قصير",
+        "textarea": "نص طويل (فقرة)",
+        "email": "بريد إلكتروني",
+        "number": "رقم",
+        "select": "قائمة منسدلة",
+        "radio": "اختيار وحيد (Radio)",
+        "checkbox": "اختيار متعدد",
+        "file": "تحميل ملف",
+        "date": "تاريخ",
+        "phone": "رقم الهاتف",
+        "website": "موقع إلكتروني",
+        "time": "وقت",
+        "section": "فاصل قسم",
+        "html": "محتوى مخصص (HTML)"
+      },
+      "placeholders": {
+        "label": "عنوان الحقل",
+        "placeholder": "نص المساعدة...",
+        "required": "حقل مطلوب"
+      }
+    },
+    "entries": {
+      "title": "ردود النموذج: {name}",
+      "noEntries": "لا توجد ردود لهذا النموذج بعد",
+      "table": {
+        "id": "معرف الرد",
+        "date": "تاريخ الإرسال",
+        "details": "التفاصيل"
+      }
+    }
+  },
+  "Tasks": {
+    "title": "مركز المهام",
+    "subtitle": "إدارة سير العمل، المواعيد، وفريق التحرير",
+    "tasksCenter": "مركز المهام",
+    "empty": "لا توجد مهام مُسندة إليك حالياً",
+    "viewList": "قائمة",
+    "viewBoard": "كنبان (لوحة)",
+    "newTask": "مهمة جديدة",
+    "noTasks": "لا توجد مهام حالياً",
+    "myTasks": "مهامي",
+    "viewAll": "عرض الكل",
+    "tasks": "المهام",
+    "addTask": "إضافة مهمة",
+    "status": {
+      "todo": "للقيام به",
+      "in_progress": "قيد التنفيذ",
+      "under_review": "قيد المراجعة",
+      "completed": "مكتمل",
+      "cancelled": "ملغاة"
+    },
+    "priority": {
+      "LOW": "منخفضة",
+      "MEDIUM": "متوسطة",
+      "HIGH": "عالية",
+      "URGENT": "عاجلة"
+    },
+    "spaces": "المساحات",
+    "selectList": "اختر قائمة من الشريط الجانبي لعرض المهام",
+    "newFolder": "مجلد جديد",
+    "createSpace": "إنشاء مساحة",
+    "searchTasks": "البحث في المهام...",
+    "listView": "قائمة",
+    "boardView": "كنبان (لوحة)"
+  },
+  "Pricing": {
+    "title": "اختر الخطة المناسبة لمستقبلك الرقمي",
+    "subtitle": "انضم إلى آلاف المستخدمين الذين يحصلون على تحليلات مدعومة بالذكاء الاصطناعي بشكل حصري.",
+    "monthly": "/شهرياً",
+    "popular": "الأكثر شعبية",
+    "securePayment": "جميع المدفوعات مؤمنة بواسطة Stripe. يمكنك إلغاء الاشتراك في أي وقت.",
+    "error": "حدث خطأ أثناء بدء عملية الدفع. يرجى المحاولة لاحقاً.",
+    "plans": {
+      "FREE": {
+        "name": "المجانية",
+        "button": "الخطة الحالية",
+        "features": [
+          "أخبار يومية محدودة",
+          "الوصول للمقالات العامة",
+          "دعم المجتمع"
+        ]
+      },
+      "BASIC": {
+        "name": "الأساسية",
+        "button": "اشترك الآن",
+        "features": [
+          "بدون إعلانات",
+          "10 مقالات ذكاء اصطناعي مكثفة",
+          "الوصول المبكر للأخبار"
+        ]
+      },
+      "PREMIUM": {
+        "name": "الاحترافية",
+        "button": "احصل على التميز",
+        "features": [
+          "وصول غير محدود",
+          "تقارير تحليلية حصرية",
+          "دعم الأولوية (24/7)"
+        ]
+      }
+    }
+  },
+  "Billing": {
+    "title": "إدارة الاشتراكات والفواتير",
+    "noSubscription": "لا يوجد اشتراك فعال",
+    "noSubscriptionDesc": "اشترك الآن للحصول على وصول غير محدود لجميع المقالات والتحليلات الحصرية المدعومة بالذكاء الاصطناعي.",
+    "browsePlans": "استعرض الخطط",
+    "currentPlan": "خطتك الحالية",
+    "nextRenewal": "تاريخ التجديد القادم:",
+    "changePlan": "هل ترغب في تغيير خطتك؟",
+    "changePlanDesc": "يمكنك ترقية أو إلغاء اشتراكك في أي وقت.",
+    "editSubscription": "تعديل الاشتراك"
+  },
+  "Roles": {
+    "title": "الصلاحيات والأدوار",
+    "subtitle": "تعريف أدوار مخصصة وتعيين صلاحيات النظام التفصيلية",
+    "newRole": "إنشاء دور جديد",
+    "editRole": "تعديل الدور",
+    "roleName": "اسم الدور",
+    "roleDesc": "الوصف",
+    "permissions": "صلاحيات النظام",
+    "saveChanges": "حفظ التغييرات",
+    "createRole": "إنشاء الدور",
+    "cancel": "إلغاء",
+    "noRoles": "لم يتم العثور على أدوار",
+    "searchHint": "البحث عن الأدوار..."
+  },
+  "Signup": {
+    "title": "تسجيل موقع جديد",
+    "subtitle": "ابدأ رحلتك الصحفية مع NexPress في دقائق",
+    "personalInfo": "المعلومات الشخصية",
+    "siteInfo": "معلومات الموقع",
+    "companyName": "اسم المؤسسة / الشركة",
+    "siteName": "اسم الموقع الصحفي",
+    "domain": "النطاق الفرعي (Subdomain)",
+    "domainPlaceholder": "مثال: news",
+    "domainAvailable": "هذا النطاق متاح!",
+    "domainTaken": "هذا النطاق مستخدم بالفعل",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "email": "البريد الإلكتروني المديري",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "submit": "إنشاء الموقع الآن",
+    "success": "تم إنشاء موقعك بنجاح! جاري تحويلك للوحة التحكم...",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "login": "تسجيل الدخول"
+  },
+  "Paywall": {
+    "title": "هذا المحتوى مخصص للمشتركين فقط",
+    "description": "أنت تقرأ نسخة محدودة من هذا المقال. اشترك الآن للوصول الكامل إلى كافة التحقيقات الحصرية والتقارير المعمقة.",
+    "subscribeNow": "اشترك الآن",
+    "login": "تسجيل الدخول"
+  },
+  "MediaEditor": {
+    "title": "محرر الوسائط المتقدم",
+    "aspectRatio": "نسبة العرض إلى الارتفاع",
+    "rotation": "تدوير الصورة",
+    "effects": "المؤثرات البصرية",
+    "blackAndWhite": "أبيض وأسود",
+    "rotate90": "تدوير 90°",
+    "original": "الأصلي",
+    "confirmEdit": "تطبيق التعديلات",
+    "processing": "جاري المعالجة..."
+  },
+  "Ads": {
+    "title": "إدارة الإعلانات",
+    "subtitle": "تحكم في الحملات الإعلانية ومواضع الظهور وتحليل الأرباح",
+    "overview": {
+      "title": "نظرة عامة",
+      "totalImpressions": "إجمالي المشاهدات",
+      "totalClicks": "إجمالي النقرات",
+      "ctr": "معدل النقر (CTR)",
+      "revenue": "الأرباح المحققة"
+    },
+    "tabs": {
+      "overview": "الإحصائيات",
+      "campaigns": "الحملات",
+      "creatives": "المواد الإعلانية",
+      "placements": "المواضع"
+    },
+    "campaigns": {
+      "title": "الحملات الإعلانية",
+      "new": "حملة جديدة",
+      "noCampaigns": "لا توجد حملات حالياً",
+      "successCreate": "تم إنشاء الحملة بنجاح",
+      "successDelete": "تم حذف الحملة بنجاح",
+      "successUpdate": "تم تحديث الحالة بنجاح",
+      "table": {
+        "name": "اسم الحملة",
+        "dates": "الفترة",
+        "status": "الحالة",
+        "budget": "الميزانية",
+        "revenue": "الأرباح"
+      },
+      "form": {
+        "name": "اسم الحملة",
+        "description": "الوصف",
+        "startDate": "تاريخ البدء",
+        "endDate": "تاريخ الانتهاء",
+        "budget": "الميزانية الإجمالية",
+        "submit": "حفظ الحملة"
+      }
+    },
+    "creatives": {
+      "title": "المواد الإعلانية",
+      "new": "تصميم جديد",
+      "noCreatives": "لا توجد مواد إعلانية مضافة",
+      "successCreate": "تمت إضافة المادة الإعلانية بنجاح",
+      "successDelete": "تم حذف المادة الإعلانية بنجاح",
+      "table": {
+        "name": "الاسم",
+        "type": "النوع",
+        "placement": "الموضع",
+        "stats": "الإحصائيات"
+      },
+      "form": {
+        "campaign": "الحملة المرتبطة",
+        "name": "عنوان المادة",
+        "type": "نوع المحتوى",
+        "placement": "موضع الظهور",
+        "content": "محتوى الإعلان (رابط أو كود)"
+      }
+    },
+    "placements": {
+      "title": "توزيع المواضع",
+      "header": "أعلى الصفحة (Header)",
+      "sidebar": "الشريط الجانبي",
+      "inArticle": "وسط المقال",
+      "footer": "أسفل الصفحة",
+      "betweenRelated": "بين المقالات ذات الصلة",
+      "stickyMobile": "شريط الموبايل العائم"
+    },
+    "charts": {
+      "performance": "أداء الإعلانات"
+    },
+    "pricing": {
+      "CPC": "الدفع مقابل النقرة (CPC)",
+      "CPM": "الدفع مقابل المشاهدة (CPM)",
+      "FLAT": "سعر ثابت"
+    }
+  },
+  "Viewer": {
+    "welcome": "مرحباً بك في صحيفة الوطن",
+    "subtitle": "اكتشف آخر الأخبار والتحليلات من فريقنا من الصحفيين المحترفين.",
+    "searchTitle": "بحث متقدم",
+    "searchDesc": "اعثر على ما تبحث عنه بالضبط باستخدام أدوات البحث القوية لدينا.",
+    "readTitle": "قراءة سلسة",
+    "readDesc": "استمتع بتجربة قراءة نظيفة ومتجاوبة على أي جهاز.",
+    "trendingTitle": "المواضيع الرائجة",
+    "trendingDesc": "ابق على اطلاع بأكثر المواضيع تداولاً في المنطقة."
+  }
+}
