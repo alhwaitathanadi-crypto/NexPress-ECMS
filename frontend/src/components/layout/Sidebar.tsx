@@ -232,7 +232,7 @@ const Sidebar = () => {
 
   const sidebarItems = useMemo((): SidebarItemType[] => {
     const role = user?.role;
-    const roleName = (typeof role === 'string' ? role : role?.name)?.toUpperCase();
+    const roleName = (typeof role === 'string' ? role : role?.name)?.toUpperCase() || '';
 
     const filteredItems: SidebarItemType[] = [];
 

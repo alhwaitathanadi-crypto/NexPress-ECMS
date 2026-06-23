@@ -21,7 +21,7 @@ import { LayoutsSchema } from '@/lib/validation';
 // Standardized Dashboard Meta-Components
 
 const ResponsiveGridLayout
- = WidthProvider(Responsive);
+ = WidthProvider(Responsive) as any;
 
 // --- Types ---
 

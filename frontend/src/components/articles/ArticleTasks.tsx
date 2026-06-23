@@ -63,8 +63,8 @@ export default function ArticleTasks({ articleId }: ArticleTasksProps) {
               <div className="flex items-start justify-between mb-4">
                 <div className={cn(
                   "px-2 py-0.5 rounded text-[10px] font-bold text-white arabic-kerning",
-                  task.status === TaskStatus.DONE ? "bg-green-500" : 
-                  task.status === TaskStatus.IN_REVIEW ? "bg-orange-500" : "bg-primary"
+                  task.status === TaskStatus.COMPLETED ? "bg-green-500" : 
+                  task.status === TaskStatus.UNDER_REVIEW ? "bg-orange-500" : "bg-primary"
                 )}>
                   {task.status}
                 </div>

@@ -42,11 +42,13 @@ export default function TasksSubSidebar({ onSelectList, selectedListId }: TasksS
         setExpandedSpaces({ [firstSpace.id]: true });
         if (firstSpace.folders && firstSpace.folders.length > 0) {
           const firstFolder = firstSpace.folders[0];
-          setExpandedFolders({ [firstFolder.id]: true });
-          
-          // Automatically select the first list if none is selected
-          if (!selectedListId && firstFolder.lists && firstFolder.lists.length > 0) {
-            onSelectList(firstFolder.lists[0].id);
+          if (firstFolder) {
+            setExpandedFolders({ [firstFolder.id]: true });
+            
+            // Automatically select the first list if none is selected
+            if (!selectedListId && firstFolder.lists && firstFolder.lists.length > 0 && firstFolder.lists[0]) {
+              onSelectList(firstFolder.lists[0].id);
+            }
           }
         }
       }

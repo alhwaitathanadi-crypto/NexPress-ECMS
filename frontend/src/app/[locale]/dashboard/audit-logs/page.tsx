@@ -31,6 +31,7 @@ interface LogEntry {
   user?: {
     fullName: string;
   };
+  userId?: string;
   ipAddress: string;
   userAgent: string;
   action: string;

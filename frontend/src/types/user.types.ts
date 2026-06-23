@@ -23,6 +23,8 @@ export interface User {
   permissionsOverride?: string[];
   subscriptionTier?: string;
   subscriptionStatus?: string;
+  is2FAEnabled?: boolean;
+  mfaVerified?: boolean;
   pushToken?: string;
   settings?: {
     bio?: string;
@@ -30,6 +32,10 @@ export interface User {
     socialLinks?: {
       twitter?: string;
       facebook?: string;
+      linkedin?: string;
+    };
+    social?: {
+      x?: string;
       linkedin?: string;
     };
     preferences?: {

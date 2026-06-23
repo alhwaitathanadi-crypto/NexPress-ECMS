@@ -1,10 +1,10 @@
 import { Injectable, OnModuleInit, Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { MeiliSearch, Index } from 'meilisearch';
+import { Meilisearch, Index } from 'meilisearch';
 
 @Injectable()
 export class MeilisearchService implements OnModuleInit {
-  private client: MeiliSearch;
+  private client: Meilisearch;
   private readonly logger = new Logger(MeilisearchService.name);
 
   constructor(private configService: ConfigService) {
@@ -13,7 +13,7 @@ export class MeilisearchService implements OnModuleInit {
       'http://localhost:7700';
     const apiKey = this.configService.get<string>('MEILISEARCH_API_KEY');
 
-    this.client = new MeiliSearch({
+    this.client = new Meilisearch({
       host,
       apiKey,
     });
