@@ -135,7 +135,7 @@ import { Ticket } from './support/entities/ticket.entity';
           Ticket,
           RefreshToken,
         ],
-        synchronize: true, // For development, allow syncing schema initially
+        synchronize: false, // Disabled for production safety to prevent data loss
       }),
     }),
     ScheduleModule.forRoot(),
